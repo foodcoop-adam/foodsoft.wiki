@@ -1,3 +1,3 @@
 Welcome to the foodsoft wiki!
 
-On the way to version 3: Upgrade to rails 2.2, implement stockit-module, refactor mail- and order-system.
+For user documentation see [[Doku]] (at the moment only in german, sorry).
