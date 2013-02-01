@@ -1,4 +1,42 @@
 Let's make foodsoft usable for people using a different language than German!
 The focus is on branch [rails3](https://github.com/bennibu/foodsoft/tree/rails3). Some localisation/internationalisation is already present in [config/locales](https://github.com/bennibu/foodsoft/tree/rails3/config/locales), but most work still needs to be done. Issue [#84](https://github.com/bennibu/foodsoft/issues/84) contains a discussion about the work.
 
-To be continued...
+## Pieces to be translated
+Each line contains the directory, size and number of files present. When you start working on one, add your name. When you're done, please mark it as done. This helps us to coordinate and avoid double work. Let's work on [wvengen/foodsoft/rails3](https://github.com/wvengen/foodsoft/tree/rails3). If you want to contribute, I can give you commit rights.
+
+* ```app/views/admin/base``` 8K, 1 file
+* ```app/views/admin/ordergroups``` 32K, 7 files
+* ```app/views/admin/users``` 32K, 7 files
+* ```app/views/admin/workgroups``` 32K, 7 files
+* ```app/views/article_categories``` 20K, 4 files
+* ```app/views/articles``` 72K, 17 files
+* ```app/views/deliveries``` 36K, 8 files
+* ```app/views/feedback``` 8K, 1 file
+* ```app/views/finance``` 4K, 1 file
+* ```app/views/finance/balancing``` 64K, 15 files
+* ```app/views/finance/financial_transactions``` 28K, 6 files
+* ```app/views/finance/group_order_articles``` 20K, 4 files
+* ```app/views/finance/invoices``` 32K, 7 files
+* ```app/views/finance/order_articles``` 32K, 7 files
+* ```app/views/finance/ordergroups``` 16K, 3 files
+* ```app/views/foodcoop``` 52K, 9 files
+* ```app/views/group_orders``` 52K, 10 files
+* ```app/views/home``` 28K, 6 files
+* ```app/views/invites``` 20K, 4 files
+* ```app/views/kaminari``` 32K, 7 files
+* ```app/views/layouts``` 24K, 5 files
+* ```app/views/login``` 16K, 3 files
+* ```app/views/mailer``` 36K, 8 files
+* ```app/views/messages``` 20K, 4 files
+* ```app/views/order_comments``` 16K, 3 files
+* ```app/views/ordergroups``` 12K, 2 files
+* ```app/views/orders``` 40K, 9 files
+* ```app/views/pages``` 48K, 11 files
+* ```app/views/sessions``` 8K, 1 file
+* ```app/views/shared``` 64K, 14 files
+* ```app/views/stockit``` 20K, 4 files
+* ```app/views/stock_takings``` 36K, 8 files
+* ```app/views/suppliers``` 28K, 6 files
+* ```app/views/tasks``` 52K, 12 files
+* ```app/views/workgroups``` 12K, 2 files
+
