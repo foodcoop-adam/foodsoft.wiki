@@ -1,7 +1,7 @@
 Let's make foodsoft usable for people using a different language than German!
 The focus is on branch [rails3](https://github.com/bennibu/foodsoft/tree/rails3). Some localisation/internationalisation is already present in [config/locales](https://github.com/bennibu/foodsoft/tree/rails3/config/locales), but most work still needs to be done. Issue [#84](https://github.com/bennibu/foodsoft/issues/84) contains a discussion about the work.
 
-## 1 - Moving text out of code, into a locales file.
+## 1 - Moving text out of code, into locales files.
 Each line contains the directory, size and number of files present. When you start working on one, add your name. When you're done, please mark it as done. This helps us to coordinate and avoid double work. Let's work on [wvengen/foodsoft/rails3](https://github.com/wvengen/foodsoft/tree/rails3). If you want to contribute, I can give you commit rights.
 
 * ```app/views/admin/base``` 8K, 1 file
