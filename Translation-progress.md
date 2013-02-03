@@ -4,8 +4,8 @@ The focus is on branch [rails3](https://github.com/bennibu/foodsoft/tree/rails3)
 ## 1 - Moving text out of code, into locales files.
 Each line contains the directory, size and number of files present. When you start working on one, add your name. When you're done, please mark it as done. This helps us to coordinate and avoid double work. Let's work on [wvengen/foodsoft/rails3](https://github.com/wvengen/foodsoft/tree/rails3). If you want to contribute, I can give you commit rights.
 
-* ```app/views/admin/base``` 8K, 1 file **(fsmanuel)**
-* ```app/views/admin/ordergroups``` 32K, 7 files **(fsmanuel)**
+* ```app/views/admin/base``` 8K, 1 file **(fsmanuel - done)**
+* ```app/views/admin/ordergroups``` 32K, 7 files **(fsmanuel - done)**
 * ```app/views/admin/users``` 32K, 7 files **(fsmanuel)**
 * ```app/views/admin/workgroups``` 32K, 7 files **(fsmanuel)**
 * ```app/views/article_categories``` 20K, 4 files
