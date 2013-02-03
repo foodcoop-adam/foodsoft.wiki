@@ -21,7 +21,7 @@ Each line contains the directory, size and number of files present. When you sta
 * ```app/views/finance/ordergroups``` 16K, 3 files
 * ```app/views/foodcoop``` 52K, 9 files
 * ```app/views/group_orders``` 52K, 10 files
-* ```app/views/home``` 28K, 6 files
+* ```app/views/home``` 28K, 6 files **(wvengen - done)**
 * ```app/views/invites``` 20K, 4 files
 * ```app/views/kaminari``` 32K, 7 files, **done** (no text)
 * ```app/views/layouts``` 24K, 5 files
