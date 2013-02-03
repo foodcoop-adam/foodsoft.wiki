@@ -6,8 +6,8 @@ Each line contains the directory, size and number of files present. When you sta
 
 * ```app/views/admin/base``` 8K, 1 file **(fsmanuel - done)**
 * ```app/views/admin/ordergroups``` 32K, 7 files **(fsmanuel - done)**
-* ```app/views/admin/users``` 32K, 7 files **(fsmanuel)**
-* ```app/views/admin/workgroups``` 32K, 7 files **(fsmanuel)**
+* ```app/views/admin/users``` 32K, 7 files **(fsmanuel - done)**
+* ```app/views/admin/workgroups``` 32K, 7 files **(fsmanuel - done)**
 * ```app/views/article_categories``` 20K, 4 files
 * ```app/views/articles``` 72K, 17 files
 * ```app/views/deliveries``` 36K, 8 files
