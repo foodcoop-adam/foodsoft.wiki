@@ -7,6 +7,8 @@ The focus is on branch [rails3](https://github.com/bennibu/foodsoft/tree/rails3)
 ## 1 - Moving text out of code, into locales files.
 Each line contains the directory, size and number of files present. When you start working on one, add your name. When you're done, please mark it as done. This helps us to coordinate and avoid double work. Let's work on [wvengen/foodsoft/rails3](https://github.com/wvengen/foodsoft/tree/rails3). If you want to contribute, I can give you commit rights.
 
+Please see [[Translating Templates]] for information on how to get text into locales files.
+
 * ```app/views/admin/base``` 8K, 1 file **(fsmanuel - done)**
 * ```app/views/admin/ordergroups``` 32K, 7 files **(fsmanuel - done)**
 * ```app/views/admin/users``` 32K, 7 files **(fsmanuel - done)**
@@ -42,8 +44,6 @@ Each line contains the directory, size and number of files present. When you sta
 * ```app/views/suppliers``` 28K, 6 files
 * ```app/views/tasks``` 52K, 12 files
 * ```app/views/workgroups``` 12K, 2 files
-
-Please see [[Translating Templates]] for information on how to do this step.
 
 ## 2 - Translating the texts
 When the text portions are gathered in locale files, it is possible to translate them. We can list them here when the previous step is done.
