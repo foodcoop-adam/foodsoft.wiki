@@ -43,6 +43,8 @@ Each line contains the directory, size and number of files present. When you sta
 * ```app/views/tasks``` 52K, 12 files
 * ```app/views/workgroups``` 12K, 2 files
 
+Please see [[Translating Templates]] for information on how to do this step.
+
 ## 2 - Translating the texts
 When the text portions are gathered in locale files, it is possible to translate them. We can list them here when the previous step is done.
 
