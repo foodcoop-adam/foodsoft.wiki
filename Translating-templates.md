@@ -44,6 +44,8 @@ Most of the time it is sensible to use quotes in the locales files. Any special 
 
 ## HTML Escaping
 
+You can skip this section at first, and come back when you find yourself wanting to put HTML inside a translation.
+
 The HAML template parser tries to be safe and escape text to HTML entities when needed. Sometimes this is not desired, however. If the strings from our locales files have no variables that may contain user input, they are safe anyway and we can print them raw by using ```!=``` instead of ```=```. An example can be found in passing a link to a translation in [sessions/new.html.haml](https://github.com/wvengen/foodsoft/blob/0c09696b2ca76eb400e687896f166e0bb35208e8/app/views/sessions/new.html.haml#L11) ([translation](https://github.com/wvengen/foodsoft/blob/0c09696b2ca76eb400e687896f166e0bb35208e8/config/locales/de/de.sessions.yml)), where
 
     Achtung, Cookies und Javascript müssen aktiviert sein!
@@ -60,5 +62,25 @@ Here two translation texts were used:
     noscript: 'NoScript'
 
 Since ```link_to()``` returns html code, it should not be escaped. Still we want to include it in the ```.nojs``` translation, since different languages may have a different word order. As all the inputs here (```%{link}```) are completely fixed, it is safe to print it raw using ```!=```.
+
+A more beautiful way to do this may be the use of ```html_safe```. I'll demonstrate that with a translation consisting of multiple paragraphs of text in [_modal_form.html.haml](https://github.com/wvengen/foodsoft/blob/034f6a8f5c079bc00e9f155ff1672fbf0b42a970/app/views/invites/_modal_form.html.haml#L6) ([translation](https://github.com/wvengen/foodsoft/blob/034f6a8f5c079bc00e9f155ff1672fbf0b42a970/config/locales/de/de.invites.yml#L9)):
+
+    %p
+      Hier kannst du eine Person in die Gruppe
+      %b=h @invite.group.name
+      einladen, die noch nicht Mitglied der Foodcoop ist.
+      %br/
+      Die Person ist dann nach erstmaliger Anmeldung automatisch Mitglied dieser Gruppe.
+
+was changed to just
+
+    = t('.body', group: @invite.group.name).html_safe
+
+so that the translator can decide how to order the paragraphs. Here the translation was put into paragraphs, and the group name was made bold using html:
+
+    body:
+      <p>Hier kannst du eine Person in die Gruppe <b>%{group}</b> einladen, die noch nicht Mitglied der Foodcoop ist.</p>
+      <p>Die Person ist dann nach erstmaliger Anmeldung automatisch Mitglied dieser Gruppe.</p>
+
 
 I hope this is enough to get you going! And please feel free to expand this.
