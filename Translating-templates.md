@@ -36,4 +36,10 @@ was changed to
 
 The corresponding text in in the locale file was set to ```Letzte Aktualisiering ist %{when} her```. Note the use of the percent sign to reference the variable given on the ```t()``` command.
 
+
+## On quotes
+
+Most of the time it is sensible to use quotes in the locales files. Any special characters in YAML files will then be treated properly. This may, however, put html code (like a ```span```) in the translated text. If this is not acceptable, for example as the value of an ```input``` field or ```textarea```, do not use quotes around the text. One example can be found in (ordergroup.html.haml)[https://github.com/wvengen/foodsoft/blob/2b11549d33b1085b61497d8022274919fa8d058a/app/views/home/ordergroup.html.haml#L24] and its (translation)[https://github.com/wvengen/foodsoft/blob/2b11549d33b1085b61497d8022274919fa8d058a/config/locales/de/de.home.yml#L67].
+
+
 I hope this is enough to get you going! And please feel free to expand this.
