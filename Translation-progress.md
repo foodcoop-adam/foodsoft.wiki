@@ -46,7 +46,39 @@ Please see [[Translating Templates]] for information on how to get text into loc
 * ```app/views/workgroups``` 12K, 2 files
 
 ## 2 - Translating the texts
-When the text portions are gathered in locale files, it is possible to translate them. We can list them here when the previous step is done.
+When the text portions are gathered in locale files, it is possible to translate them. We can list them here when the previous step is done. You can just open the ```de.xxx.yml``` file, translate it, save it as ```en.xxx.yml``` and send it to me. Please let me know on which you are working, so that no double work is done.
+
+If you know how to use git/Github, do feel free to just have a shot, keeping the list below updated. Do check that the step above was fully done before translating!
+
+* ```defaults``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.defaults.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.defaults.yml), mostly done
+* ```admin``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.admin.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.admin.yml)
+* ```article_categories``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.article_categories.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.article_categories.yml)
+* ```articles``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.articles.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.articles.yml)
+* ```deliveries``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.deliveries.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.deliveries.yml)
+* ```feedback``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.feedback.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.feedback.yml)
+* ```finance``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.finance.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.finance.yml)
+* ```foodcoop``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.foodcoop.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.foodcoop.yml)
+* ```group_orders``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.group_orders.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.group_orders.yml)
+* ```home``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.home.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.home.yml)
+* ```invites``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.invites.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.invites.yml)
+* ```kaminari``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.kaminari.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.kaminari.yml)
+* ```layouts``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.layouts.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.layouts.yml)
+* ```login``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.login.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.login.yml)
+* ```mailer``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.mailer.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.mailer.yml)
+* ```messages``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.messages.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.messages.yml)
+* ```order_comments``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.order_comments.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.order_comments.yml)
+* ```ordergroups``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.ordergroups.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.ordergroups.yml)
+* ```orders``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.orders.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.orders.yml)
+* ```pages``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.pages.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.pages.yml)
+* ```sessions``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.sessions.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.sessions.yml)
+* ```shared``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.shared.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.shared.yml)
+* ```stockit``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.stockit.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.stockit.yml)
+* ```stock_takings``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.stock_takings.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.stock_takings.yml)
+* ```suppliers``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.suppliers.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.suppliers.yml)
+* ```tasks``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.tasks.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.tasks.yml)
+* ```workgroups``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.workgroups.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.workgroups.yml)
+
+
 
 ## 3 - Checking the translations
 Since the text portions are somewhat isolated in the file, it is probably a good idea to check the website, and go through them. There will probably be some things to clarify.
