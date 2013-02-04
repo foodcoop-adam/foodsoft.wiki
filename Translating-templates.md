@@ -6,7 +6,7 @@ was changed to
 
      %h3= t '.title'
    
-The ```=``` lets the remainder of the line be parsed as code. The ```t()``` function takes care of translation, and it argument ```'.title'``` is an identifier. Since it starts with a ```.```, Ruby on Rails prepends the locale, view directory and simplified filename, so that the full identifier becomes ```de.home.start_nav```. This is put into [config/locales/de/de.home.yml](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.home.yml#L33).
+The ```=``` lets the remainder of the line be parsed as code. The ```t()``` function takes care of translation, and it argument ```'.title'``` is an identifier. Since it starts with a ```.```, Ruby on Rails prepends view directory and simplified filename in addition to the locale, so that the full identifier becomes ```de.home.start_nav```. This is put into [config/locales/de/de.home.yml](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.home.yml#L33).
 
 When there is a more complex command on the line, the function call needs to have brackets. E.g.
 
