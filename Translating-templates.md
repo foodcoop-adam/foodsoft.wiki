@@ -42,4 +42,23 @@ The corresponding text in in the locale file was set to ```Letzte Aktualisiering
 Most of the time it is sensible to use quotes in the locales files. Any special characters in YAML files will then be treated properly. This may, however, put html code (like a ```span```) in the translated text. If this is not acceptable, for example as the value of an ```input``` field or ```textarea```, do not use quotes around the text. One example can be found in [ordergroup.html.haml](https://github.com/wvengen/foodsoft/blob/2b11549d33b1085b61497d8022274919fa8d058a/app/views/home/ordergroup.html.haml#L24) and its [translation](https://github.com/wvengen/foodsoft/blob/2b11549d33b1085b61497d8022274919fa8d058a/config/locales/de/de.home.yml#L67).
 
 
+## HTML Escaping
+
+The HAML template parser tries to be safe and escape text to HTML entities when needed. Sometimes this is not desired, however. If the strings from our locales files have no variables that may contain user input, they are safe anyway and we can print them raw by using ```!=``` instead of ```=```. An example can be found in passing a link to a translation in [sessions/new.html.haml](https://github.com/wvengen/foodsoft/blob/0c09696b2ca76eb400e687896f166e0bb35208e8/app/views/sessions/new.html.haml#L11) ([translation](https://github.com/wvengen/foodsoft/blob/0c09696b2ca76eb400e687896f166e0bb35208e8/config/locales/de/de.sessions.yml)), where
+
+    Achtung, Cookies und Javascript müssen aktiviert sein!
+    = link_to "NoScript", "http://noscript.net/"
+    bitte abschalten.
+
+was changed to
+
+    != t '.nojs', link: link_to(t('.noscript'), "http://noscript.net/")
+
+Here two translations texts were used:
+
+    nojs: 'Achtung, Cookies und Javascript müssen aktiviert sein! %{link} bitte abschalten.'
+    noscript: 'NoScript'
+
+Since ```link_to()``` returns html code, it should not be escaped. Still we want to include it in the ```.nojs``` translation, since different languages may have a different word order. As all the inputs here (```%{link}```) are completely fixed, it is safe to print it raw using ```!=```.
+
 I hope this is enough to get you going! And please feel free to expand this.
