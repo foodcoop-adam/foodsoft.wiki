@@ -1,3 +1,0 @@
-Welcome to the foodsoft wiki!
-
-For user documentation see [[Doku]] (at the moment only in german, sorry).
