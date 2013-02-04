@@ -54,7 +54,7 @@ was changed to
 
     != t '.nojs', link: link_to(t('.noscript'), "http://noscript.net/")
 
-Here two translations texts were used:
+Here two translation texts were used:
 
     nojs: 'Achtung, Cookies und Javascript müssen aktiviert sein! %{link} bitte abschalten.'
     noscript: 'NoScript'
