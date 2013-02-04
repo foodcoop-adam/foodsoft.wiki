@@ -46,7 +46,7 @@ Please see [[Translating Templates]] for information on how to get text into loc
 * ```app/views/workgroups``` 12K, 2 files
 
 ## 2 - Translating the texts
-When the text portions are gathered in locale files, it is possible to translate them. We can list them here when the previous step is done. You can just open the ```de.xxx.yml``` file (follow the 'de' link in the list below, press the "Raw" button in the top right, save it), translate it, save it as ```en.xxx.yml``` and send it to me. Please let me know on which you are working, so that no double work is done.
+When the text portions are gathered in locale files, it is possible to translate them. We can list them here when the previous step is done. You can just open the ```de.xxx.yml``` file (follow the 'de' link in the list below, press the "Raw" button in the top right, save it), translate it, save it as ```en.xxx.yml``` and send it to me. Please let me know on which you are working, so that no double work is done. If you get a 404 error on the "de" link, it means that one isn't ready yet. Refer to the list above (under 1) to see which are.
 
 Please make sure that you keep spaces/tabs/whitespace as it is, because the software is sensitive to that.
 
