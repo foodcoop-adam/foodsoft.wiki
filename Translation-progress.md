@@ -29,9 +29,9 @@ Please see [[Translating Templates]] for information on how to get text into loc
 * ```app/views/home``` 28K, 6 files **(wvengen - done + controller)**
 * ```app/views/invites``` 20K, 4 files **(wvengen - done + controller)**
 * ```app/views/kaminari``` 32K, 7 files, **(done)** no texts
-* ```app/views/layouts``` 24K, 5 files **(wvengen - done + **no** controller)**
-* ```app/views/login``` 16K, 3 files **(wvengen - done + no controller)**
-* ```app/views/mailer``` 36K, 8 files **(wvengen - done + **no** controller)**
+* ```app/views/layouts``` 24K, 5 files **(wvengen - done)** no controller
+* ```app/views/login``` 16K, 3 files **(wvengen - done + controller)**
+* ```app/views/mailer``` 36K, 8 files **(wvengen - done)** no controller
 * ```app/views/messages``` 20K, 4 files
 * ```app/views/order_comments``` 16K, 3 files
 * ```app/views/ordergroups``` 12K, 2 files
