@@ -42,6 +42,20 @@ The corresponding text in in the locale file was set to ```Letzte Aktualisiering
 Most of the time it is sensible to use quotes in the locales files. Any special characters in YAML files will then be treated properly. This may, however, put html code (like a ```span```) in the translated text. If this is not acceptable, for example as the value of an ```input``` field or ```textarea```, do not use quotes around the text. One example can be found in [ordergroup.html.haml](https://github.com/wvengen/foodsoft/blob/2b11549d33b1085b61497d8022274919fa8d058a/app/views/home/ordergroup.html.haml#L24) and its [translation](https://github.com/wvengen/foodsoft/blob/2b11549d33b1085b61497d8022274919fa8d058a/config/locales/de/de.home.yml#L67).
 
 
+## Newlines in emails
+
+Some templates are for email messages. By default, the yaml template system ignores empty lines (which makes sense for web pages), but for emails they are important. To keep those, start the text with a ```|``` sign, like [de.mailer.yml](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.mailer.yml#L12):
+
+    text: |
+      Hallo!
+
+      %{user} <%{mail}> hat dich in die Gruppe "%{group}" eingeladen.
+      Um die Einladung anzunehmen und der Foodcoop beizutreten, gehe zu: %{link}
+      Dieser Link kann nur einmal aufgerufen werden und ist nur bis %{expires} gültig.
+        
+      Grüße sendet die Foodsoft!
+
+
 ## HTML Escaping
 
 You can skip this section at first, and come back when you find yourself wanting to put HTML inside a translation.
