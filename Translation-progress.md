@@ -41,7 +41,7 @@ Please see [[Translating Templates]] for information on how to get text into loc
 * ```app/views/shared``` 64K, 14 files
 * ```app/views/stockit``` 20K, 4 files
 * ```app/views/stock_takings``` 36K, 8 files
-* ```app/views/suppliers``` 28K, 6 files
+* ```app/views/suppliers``` 28K, 6 files **(wvengen - done)** no controller yet
 * ```app/views/tasks``` 52K, 12 files
 * ```app/views/workgroups``` 12K, 2 files
 
