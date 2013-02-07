@@ -54,7 +54,7 @@ If you know how to use git/Github, do feel free to just have a shot, keeping the
 
 * ```defaults``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.defaults.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.defaults.yml), mostly done
 * ```admin``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.admin.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.admin.yml)
-* ```article_categories``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.article_categories.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.article_categories.yml)
+* ```article_categories``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.article_categories.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.article_categories.yml) **(johanna/wvengen - done)**
 * ```articles``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.articles.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.articles.yml)
 * ```deliveries``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.deliveries.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.deliveries.yml)
 * ```feedback``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.feedback.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.feedback.yml)
@@ -62,7 +62,7 @@ If you know how to use git/Github, do feel free to just have a shot, keeping the
 * ```foodcoop``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.foodcoop.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.foodcoop.yml)
 * ```group_orders``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.group_orders.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.group_orders.yml)
 * ```home``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.home.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.home.yml)
-* ```invites``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.invites.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.invites.yml)
+* ```invites``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.invites.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.invites.yml) **(johanna/wvengen - done)**
 * ```kaminari``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.kaminari.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.kaminari.yml)
 * ```layouts``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.layouts.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.layouts.yml)
 * ```login``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.login.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.login.yml)
@@ -72,7 +72,7 @@ If you know how to use git/Github, do feel free to just have a shot, keeping the
 * ```ordergroups``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.ordergroups.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.ordergroups.yml)
 * ```orders``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.orders.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.orders.yml)
 * ```pages``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.pages.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.pages.yml)
-* ```sessions``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.sessions.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.sessions.yml)
+* ```sessions``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.sessions.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.sessions.yml) **(johanna/wvengen - done)**
 * ```shared``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.shared.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.shared.yml)
 * ```stockit``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.stockit.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.stockit.yml)
 * ```stock_takings``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.stock_takings.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.stock_takings.yml)
