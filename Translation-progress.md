@@ -53,8 +53,8 @@ Please make sure that you keep spaces/tabs/whitespace as it is, because the soft
 If you know how to use git/Github, do feel free to just have a shot, keeping the list below updated. Do check that the step above was fully done before.
 
 * ```defaults``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.defaults.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.defaults.yml), mostly done
-* ```admin``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.admin.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.admin.yml)
-* ```article_categories``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.article_categories.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.article_categories.yml) **(johanna/wvengen - done)**
+* ```admin``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.admin.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.admin.yml) **(johanna/wvengen - done)**
+* ```article_categories``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.article_categories.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.article_categories.yml)
 * ```articles``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.articles.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.articles.yml)
 * ```deliveries``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.deliveries.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.deliveries.yml)
 * ```feedback``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.feedback.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.feedback.yml)
