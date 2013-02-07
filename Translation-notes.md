@@ -11,7 +11,7 @@ Some hints to help us obtain a clear, beautiful and consistent translation.
   This is also valid for names. _"Foodsoft"_ is like that, always starting with a capital (because it is a name). Sometimes you may encounter the word with the 's' capitalised as well. This is old, and better be changed for consistency.
 
 ## Word list
-Please use these terms where applicable. Note spelling. If something is capitalised here, capitalise it everywhere; if not, only where the language would normally use capitals. These list contain just singular forms, unless otherwise mentioned.
+Please use these terms where applicable. Note spelling. If something is capitalised here, capitalise it everywhere; if not, only where the language would normally use capitals. This list contains just singular forms, unless otherwise mentioned.
 
 Consistency is everything.
 
