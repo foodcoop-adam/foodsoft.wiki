@@ -2,6 +2,7 @@ Let's make foodsoft usable for people using a different language than German!
 The focus is on branch [rails3](https://github.com/bennibu/foodsoft/tree/rails3). Some localisation/internationalisation is already present in [config/locales](https://github.com/bennibu/foodsoft/tree/rails3/config/locales), but most work still needs to be done. Issue [#84](https://github.com/bennibu/foodsoft/issues/84) contains a discussion about the work.
 
 ### Hints
+* If you're not so technical, see step 2 and 3 below.
 * To change the interface language to English, you may need to edit [application_controller.rb#147](https://github.com/bennibu/foodsoft/blob/rails3/app/controllers/application_controller.rb#L147) and change it to ```I18n.locale = :en```.
 
 ## 1 - Moving text out of code, into locales files.
