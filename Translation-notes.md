@@ -7,3 +7,11 @@ Some hints to help us obtain a clear, beautiful and consistent translation.
 * **Word order** can sometimes be completely different in the translation. Please feel free to change sentences radically. The aim is to convey meaning and smoothly communicate. This is often done differently in different languages.
   * e.g. _"Hier kannst du eine Person in die Gruppe %{group} einladen, die noch nicht Mitglied der Foodcoop ist."_ could  be translated to _"Here you can invite someone, who is not yet a member of the foodcoop, to the group %{group}."_
 * Please don't miss quotes. Not even at the end of a line.
+* Be consistent, also with other people's translations (when it makes sense) - see the word list below. Some words point to concepts in the software, like _"workgroup"_ or _"household"_. While _"work group"_ may be more natural to British speakers, the concept as used here is written as one word.
+  This is also valid for names. _"Foodsoft"_ is like that, always starting with a capital (because it is a name). Sometimes you may encounter the word with the 's' capitalised as well. This is old, and better be changed for consistency.
+
+## Word list
+Please use these terms where applicable. Note spelling. If something is capitalised here, capitalise it everywhere; if not, only where the language would normally use capitals.
+
+Consistency is everything.
+
