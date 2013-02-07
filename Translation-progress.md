@@ -50,6 +50,8 @@ When the text portions are gathered in locale files, it is possible to translate
 
 Please make sure that you keep spaces/tabs/whitespace as it is, because the software is sensitive to that.
 
+Translating software is not always straightforward, please see [[Translation notes]].
+
 If you know how to use git/Github, do feel free to just have a shot, keeping the list below updated. Do check that the step above was fully done before.
 
 * ```defaults``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.defaults.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.defaults.yml), mostly done
