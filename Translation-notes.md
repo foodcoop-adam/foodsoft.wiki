@@ -16,6 +16,6 @@ Please use these terms where applicable. Note spelling. If something is capitali
 Consistency is everything.
 
 * **Foodsoft** (all) -- name of the product
-* **household** (all) - **Bestellgruppe** (de) - **huishouden** (nl)
-* **workgroup** (all) - **Arbeitsgruppe** (de) - **werkgroep** (nl)
+* **household** (en) - **Bestellgruppe** (de) - **huishouden** (nl)
+* **workgroup** (en) - **Arbeitsgruppe** (de) - **werkgroep** (nl)
 * ...
