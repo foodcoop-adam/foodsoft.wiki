@@ -53,7 +53,7 @@ Please make sure that you keep spaces/tabs/whitespace as it is, because the soft
 
 Translating software is not always straightforward, please see [[Translation notes]].
 
-If you know how to use git/Github, do feel free to just have a shot, keeping the list below updated. Do check that the step above was fully done before.
+If you know how to use git/Github, do feel free to just have a shot, keeping the list below updated. Do check that step 1 above was fully done before.
 
 * ```defaults``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.defaults.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.defaults.yml), mostly done
 * ```admin``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.admin.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.admin.yml) **(johanna/wvengen - done)**
