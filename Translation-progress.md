@@ -26,7 +26,7 @@ Please see [[Translating Templates]] for information on how to get text into loc
 * ```app/views/finance/order_articles``` 32K, 7 files
 * ```app/views/finance/ordergroups``` 16K, 3 files
 * ```app/views/foodcoop``` 52K, 9 files
-* ```app/views/group_orders``` 52K, 10 files
+* ```app/views/group_orders``` 52K, 10 files **(wvengen - done + controller)**
 * ```app/views/home``` 28K, 6 files **(wvengen - done + controller)**
 * ```app/views/invites``` 20K, 4 files **(wvengen - done + controller)**
 * ```app/views/kaminari``` 32K, 7 files, **(done)** no texts
