@@ -10,15 +10,15 @@ Each line contains the directory, size and number of files present. When you sta
 
 Please see [[Translating Templates]] for information on how to get text into locales files.
 
-* ```app/views/admin/base``` 8K, 1 file **(fsmanuel - done)**
-* ```app/views/admin/ordergroups``` 32K, 7 files **(fsmanuel - done)**
-* ```app/views/admin/users``` 32K, 7 files **(fsmanuel - done)**
-* ```app/views/admin/workgroups``` 32K, 7 files **(fsmanuel - done)**
-* ```app/views/article_categories``` 20K, 4 files
+* ```app/views/admin/base``` 8K, 1 file **(fsmanuel - done + controllers)**
+* ```app/views/admin/ordergroups``` 32K, 7 files **(fsmanuel - done + controllers)**
+* ```app/views/admin/users``` 32K, 7 files **(fsmanuel - done + controllerw)**
+* ```app/views/admin/workgroups``` 32K, 7 files **(fsmanuel - done + controllers)**
+* ```app/views/article_categories``` 20K, 4 files **(fsmanuel)**
 * ```app/views/articles``` 72K, 17 files
 * ```app/views/deliveries``` 36K, 8 files
-* ```app/views/feedback``` 8K, 1 file
-* ```app/views/finance``` 4K, 1 file
+* ```app/views/feedback``` 8K, 1 file **(fsmanuel)**
+* ```app/views/finance``` 4K, 1 file **(fsmanuel)**
 * ```app/views/finance/balancing``` 64K, 15 files
 * ```app/views/finance/financial_transactions``` 28K, 6 files
 * ```app/views/finance/group_order_articles``` 20K, 4 files
