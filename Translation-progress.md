@@ -82,6 +82,7 @@ If you know how to use git/Github, do feel free to just have a shot, keeping the
 * ```suppliers``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.suppliers.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.suppliers.yml)
 * ```tasks``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.tasks.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.tasks.yml)
 * ```workgroups``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.workgroups.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.workgroups.yml)
+* ```simple_form``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.simple_form.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.simple_form.yml)
 
 
 
