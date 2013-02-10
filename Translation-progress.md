@@ -19,7 +19,7 @@ Please see [[Translating Templates]] for information on how to get text into loc
 * ```app/views/deliveries``` 36K, 8 files
 * ```app/views/feedback``` 8K, 1 file **(fsmanuel - done + controllers)**
 * ```app/views/finance``` 4K, 1 file **(fsmanuel - done)**
-* ```app/views/finance/balancing``` 64K, 15 files **(fsmanuel)**
+* ```app/views/finance/balancing``` 64K, 15 files **(fsmanuel done + controllers)**
 * ```app/views/finance/financial_transactions``` 28K, 6 files **(fsmanuel)**
 * ```app/views/finance/group_order_articles``` 20K, 4 files **(fsmanuel)**
 * ```app/views/finance/invoices``` 32K, 7 files **(fsmanuel)**
