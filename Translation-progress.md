@@ -77,12 +77,12 @@ If you know how to use git/Github, do feel free to just have a shot, keeping the
 * ```pages``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.pages.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.pages.yml)
 * ```sessions``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.sessions.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.sessions.yml) **(johanna/wvengen - done)**
 * ```shared``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.shared.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.shared.yml) **(johanna/wvengen - done)**
-* ```stockit``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.stockit.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.stockit.yml)
+* ```stockit``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.stockit.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.stockit.yml) **(johanna/wvengen - done)**
 * ```stock_takings``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.stock_takings.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.stock_takings.yml)
 * ```suppliers``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.suppliers.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.suppliers.yml) **(johanna/wvengen - done)**
 * ```tasks``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.tasks.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.tasks.yml)
 * ```workgroups``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.workgroups.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.workgroups.yml)
-* ```simple_form``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.simple_form.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.simple_form.yml)
+* ```simple_form``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.simple_form.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.simple_form.yml) **(johanna/wvengen - done)**
 
 
 
