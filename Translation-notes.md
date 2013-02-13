@@ -18,4 +18,7 @@ Consistency is everything.
 * **Foodsoft** (all) -- name of the product
 * **household** (en) - **Bestellgruppe** (de) - **huishouden** (nl)
 * **workgroup** (en) - **Arbeitsgruppe** (de) - **werkgroep** (nl)
+* **net** (en) - **Netto** (de) - **netto** (nl)
+* **gross** (en) - **Brutto** (de) - **bruto** (nl)
+* **database** (all)
 * ...
