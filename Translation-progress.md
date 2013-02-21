@@ -45,6 +45,7 @@ Please see [[Translating Templates]] for information on how to get text into loc
 * ```app/views/suppliers``` 28K, 6 files **(wvengen - done + controller)**
 * ```app/views/tasks``` 52K, 12 files
 * ```app/views/workgroups``` 12K, 2 files **(wvengen - done + controller)** (except some english table headings that probably aren't really used)
+* ```config/navigation.rb``` 4K, 1 file **(wvengen - done)** no controller
 
 ## 2 - Translating the texts
 When the text portions are gathered in locale files, it is possible to translate them. We can list them here when the previous step is done. You can just open the ```de.xxx.yml``` file (follow the 'de' link in the list below, press the "Raw" button in the top right, save it), translate it, save it as ```en.xxx.yml``` and send it to me. Please let me know on which you are working, so that no double work is done. If you get a 404 error on the "de" link, it means that one isn't ready yet. Refer to the list above (under 1) to see which are.
@@ -81,7 +82,7 @@ If you know how to use git/Github, do feel free to just have a shot, keeping the
 * ```tasks``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.tasks.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.tasks.yml)
 * ```workgroups``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.workgroups.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.workgroups.yml)
 * ```simple_form``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.simple_form.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.simple_form.yml) **(johanna/wvengen - done)**
-
+* ```navigation``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.navigation.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.navigation.yml) 
 
 
 ## 3 - Checking the translations
