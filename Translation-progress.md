@@ -63,7 +63,7 @@ If you know how to use git/Github, do feel free to just have a shot, keeping the
 * ```deliveries``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.deliveries.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.deliveries.yml)
 * ```feedback``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.feedback.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.feedback.yml) **(johanna/wvengen - done)**
 * ```finance``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.finance.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.finance.yml)
-* ```foodcoop``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.foodcoop.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.foodcoop.yml)
+* ```foodcoop``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.foodcoop.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.foodcoop.yml) **(johanna/wvengen - done)**
 * ```group_orders``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.group_orders.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.group_orders.yml) **(johanna/wvengen - done)**
 * ```home``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.home.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.home.yml) **(johanna/wvengen - done)**
 * ```invites``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.invites.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.invites.yml) **(johanna/wvengen - done)**
@@ -82,7 +82,7 @@ If you know how to use git/Github, do feel free to just have a shot, keeping the
 * ```tasks``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.tasks.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.tasks.yml)
 * ```workgroups``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.workgroups.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.workgroups.yml)
 * ```simple_form``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.simple_form.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.simple_form.yml) **(johanna/wvengen - done)**
-* ```navigation``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.navigation.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.navigation.yml) 
+* ```navigation``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.navigation.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.navigation.yml)  **(johanna/wvengen - done)**
 
 
 ## 3 - Checking the translations
