@@ -22,8 +22,8 @@ Please see [[Translating Templates]] for information on how to get text into loc
 * ```app/views/finance/balancing``` 64K, 15 files **(fsmanuel done + controllers)**
 * ```app/views/finance/financial_transactions``` 28K, 6 files **(fsmanuel done + controllers)**
 * ```app/views/finance/group_order_articles``` 20K, 4 files **(fsmanuel done + controllers)**
-* ```app/views/finance/invoices``` 32K, 7 files **(fsmanuel/wvengen done)**
-* ```app/views/finance/order_articles``` 32K, 7 files **(fsmanuel)**
+* ```app/views/finance/invoices``` 32K, 7 files **(fsmanuel/wvengen done + controllers)**
+* ```app/views/finance/order_articles``` 32K, 7 files **(fsmanuel/wvengen done + controllers)**
 * ```app/views/finance/ordergroups``` 16K, 3 files **(fsmanuell done + controllers)**
 * ```app/views/foodcoop``` 52K, 9 files **(wvengen - done + controller)**
 * ```app/views/group_orders``` 52K, 10 files **(wvengen - done + controller)**
