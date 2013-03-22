@@ -15,7 +15,7 @@ Please see [[Translating Templates]] for information on how to get text into loc
 * ```app/views/admin/users``` 32K, 7 files **(fsmanuel - done + controllerw)**
 * ```app/views/admin/workgroups``` 32K, 7 files **(fsmanuel - done + controllers)**
 * ```app/views/article_categories``` 20K, 4 files **(fsmanuel)**
-* ```app/views/articles``` 72K, 17 files
+* ```app/views/articles``` 72K, 17 files **(wvengen - done + controller)**
 * ```app/views/deliveries``` 36K, 8 files
 * ```app/views/feedback``` 8K, 1 file **(fsmanuel - done + controllers)**
 * ```app/views/finance``` 4K, 1 file **(fsmanuel - done)**
