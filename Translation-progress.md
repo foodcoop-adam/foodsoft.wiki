@@ -16,7 +16,7 @@ Please see [[Translating Templates]] for information on how to get text into loc
 * ```app/views/admin/workgroups``` 32K, 7 files **(fsmanuel - done + controllers)**
 * ```app/views/article_categories``` 20K, 4 files **(wvengen - done + controllers)**
 * ```app/views/articles``` 72K, 17 files **(wvengen - done + controller)**
-* ```app/views/deliveries``` 36K, 8 files
+* ```app/views/deliveries``` 36K, 8 files **(wvengen - done + controller)**
 * ```app/views/feedback``` 8K, 1 file **(fsmanuel - done + controllers)**
 * ```app/views/finance``` 4K, 1 file **(fsmanuel - done)**
 * ```app/views/finance/balancing``` 64K, 15 files **(fsmanuel done + controllers)**
@@ -47,6 +47,7 @@ Please see [[Translating Templates]] for information on how to get text into loc
 * ```app/views/workgroups``` 12K, 2 files **(wvengen - done + controller)** (except some english table headings that probably aren't really used)
 * ```config/navigation.rb``` 4K, 1 file **(wvengen - done)** no controller
 * ```app/documents``` 20K, 4 files **(wvengen - done)** no controller
+* ```helpers/``` 88K, 19 files **(wvengen - done)** (to ``<lang>.defaults.yml``)
 
 ## 2 - Translating the texts
 When the text portions are gathered in locale files, it is possible to translate them. We can list them here when the previous step is done. You can just open the ```de.xxx.yml``` file (follow the 'de' link in the list below, press the "Raw" button in the top right, save it), translate it, save it as ```en.xxx.yml``` and send it to me. Please let me know on which you are working, so that no double work is done. If you get a 404 error on the "de" link, it means that one isn't ready yet. Refer to the list above (under 1) to see which are.
