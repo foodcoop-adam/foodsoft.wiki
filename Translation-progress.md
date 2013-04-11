@@ -86,7 +86,7 @@ If you know how to use git/Github, do feel free to just have a shot, keeping the
 * ```workgroups``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.workgroups.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.workgroups.yml) **(johanna/wvengen - done)**
 * ```simple_form``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.simple_form.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.simple_form.yml) **(johanna/wvengen - done)**
 * ```navigation``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.navigation.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.navigation.yml)  **(johanna/wvengen - done)**
-* ```documents``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.documents.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.documents.yml)
+* ```documents``` [de](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/de/de.documents.yml) -> [en](https://github.com/wvengen/foodsoft/blob/rails3/config/locales/en/en.documents.yml)  **(johanna/wvengen - done)**
 
 
 ## 3 - Checking the translations
