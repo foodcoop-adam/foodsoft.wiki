@@ -6,6 +6,7 @@ The focus is on branch [rails3](https://github.com/bennibu/foodsoft/tree/rails3)
 * To change the interface language to English, you may need to edit [application_controller.rb#147](https://github.com/bennibu/foodsoft/blob/rails3/app/controllers/application_controller.rb#L147) and change it to ```I18n.locale = :en```.
 
 ## 1 - Moving text out of code, into locales files.
+**This step is fully done!**
 Each line contains the directory, size and number of files present. When you start working on one, add your name. When you're done, please mark it as done. This helps us to coordinate and avoid double work. Let's work on [wvengen/foodsoft/rails3](https://github.com/wvengen/foodsoft/tree/rails3). If you want to contribute, [wvengen](https://github.com/wvengen) can give you commit rights.
 
 Please see [[Translating Templates]] for information on how to get text into locales files.
