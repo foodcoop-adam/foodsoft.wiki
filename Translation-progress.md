@@ -43,7 +43,7 @@ Please see [[Translating Templates]] for information on how to get text into loc
 * ```app/views/stockit``` 20K, 4 files **(wvengen - done + controller)**
 * ```app/views/stock_takings``` 36K, 8 files **(wvengen - done + controller)**
 * ```app/views/suppliers``` 28K, 6 files **(wvengen - done + controller)**
-* ```app/views/tasks``` 52K, 12 files
+* ```app/views/tasks``` 52K, 12 files **(wvengen - done + controller)**
 * ```app/views/workgroups``` 12K, 2 files **(wvengen - done + controller)** (except some english table headings that probably aren't really used)
 * ```config/navigation.rb``` 4K, 1 file **(wvengen - done)** no controller
 * ```app/documents``` 20K, 4 files **(wvengen - done)** no controller
