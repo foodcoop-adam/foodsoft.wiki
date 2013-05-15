@@ -22,6 +22,6 @@ Consistency is everything.
 * **gross** (en) - **Brutto** (de) - **bruto** (nl)
 * **lot** ?or? **unit** (en) - **Gebinde** (de) - ? (nl)
 * **lot size** ?or? **unit quantity** (en) - **Gebindegröße** (de) - ? (nl)
-* **you** (en) - **di** ?or? **Du** ?or? **Sie** (de) - **je** en **jij* (nl)
+* **you** (en) - **du** ?or? **Du** ?or? **Sie** (de) - **je** en **jij* (nl)
 * **database** (all)
 * ...
