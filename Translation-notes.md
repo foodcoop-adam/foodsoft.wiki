@@ -20,5 +20,7 @@ Consistency is everything.
 * **workgroup** (en) - **Arbeitsgruppe** (de) - **werkgroep** (nl)
 * **net** (en) - **Netto** (de) - **netto** (nl)
 * **gross** (en) - **Brutto** (de) - **bruto** (nl)
+* **lot** ?or? **unit** (en) - **Gebinde** (de) - ?
+* **lot size** ?or? **unit quantity** (en) - **Gebindegröße** (de) - ?
 * **database** (all)
 * ...
