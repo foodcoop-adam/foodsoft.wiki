@@ -7,7 +7,7 @@ Adapting software for multiple languages consists of three areas:
 ## Translators
 You can work on translations using [localeapp](http://www.localeapp.com/) in [project 4867](http://www.localeapp.com/projects/4867) ([sign up](http://www.localeapp.com/users/sign_up) to edit). We're working on adding a special foodsoft installation for translation where these changes are immediately visible.
 
-Translating software can be tricky, as texts are often very short, sometimes with an unclear context. Please read the [hints](https://github.com/bennibu/foodsoft/wiki/Translation-notes), and feel free to add to them.
+Translating software can be tricky, as texts are often very short, sometimes with an unclear context. Please read the [hints](https://github.com/foodcoops/foodsoft/wiki/Translation-notes), and feel free to add to them.
 
 ## Developers
 Translations live in the files `config/locales/:lang/:lang.:component.yml`, split mostly by view (controller and model are put in there too, apart from some cases which get their own file or are put in 'defaults'). There are some [basic notes on i18n](https://github.com/bennibu/foodsoft/wiki/Translating-templates).
@@ -24,5 +24,5 @@ Foodcoops may use a slightly modified version of foodsoft. They need their own l
 
 
 ## Related links
-* Issues: [bennibu/#84](https://github.com/bennibu/foodsoft/issues/84) on i18n and English, [wvengen/#1](https://github.com/wvengen/foodsoft/issues/1) on Dutch
-* Foodsoft [translation notes](https://github.com/bennibu/foodsoft/wiki/Translation-notes) 
+* Issues: [bennibu/#84](https://github.com/foodcoops/foodsoft/issues/84) on i18n and English, [wvengen/#1](https://github.com/wvengen/foodsoft/issues/1) on Dutch
+* Foodsoft [translation notes](https://github.com/foodcoops/foodsoft/wiki/Translation-notes) 
