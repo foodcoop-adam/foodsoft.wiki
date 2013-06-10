@@ -4,7 +4,6 @@ Foodsoft is intended to be used by non-profit food cooperatives. Who _is_ curren
   <tr>
     <th>Name</th>
     <th>City</th>
-    <th>What</th>
     <th>Fork (if any)</th>
   </tr>
   <tr>
