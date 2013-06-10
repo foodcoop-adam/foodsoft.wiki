@@ -7,12 +7,14 @@ Adapting software for multiple languages consists of three areas:
 ## Translators
 You can work on translations using [localeapp](http://www.localeapp.com/) in [project 4867](http://www.localeapp.com/projects/4867) ([sign up](http://www.localeapp.com/users/sign_up) to edit). We're working on adding a special foodsoft installation for translation where these changes are immediately visible.
 
-Translating software can be tricky, as texts are often very short, sometimes with an unclear context. Please read the [hints](https://github.com/foodcoops/foodsoft/wiki/Translation-notes), and feel free to add to them.
+Translating software can be tricky, as texts are often very short, sometimes with an unclear context. Please read the [translation notes](Translation-notes), and feel free to add to them.
 
 ## Developers
-Translations live in the files `config/locales/:lang/:lang.:component.yml`, split mostly by view (controller and model are put in there too, apart from some cases which get their own file or are put in 'defaults'). There are some [basic notes on i18n](https://github.com/bennibu/foodsoft/wiki/Translating-templates).
+Translations live in the files `config/locales/:lang.yml`. For some hints on moving from texts in templates to internationalized texts, please see [translating templates][Translating-templates].
 
-As we keep our translations in separate files, and localeapp only returns a single file, we need to split them accordingly before they can be merged into the repository. This is pending.
+When adding a translation, please add them to localeapp too. This can be done by adding the keys manually (using `localeapp` or the web interface), or re-importing the whole file (but DO CHECK that you don't overwrite updated translations in localeapp!!!). Then pull changes so that the files contain what is returned from localeapp, which may have different whitespace and such than your edit. We'd like to keep it clean.
+
+**TODO** this need to be smoothed out in a no-fail step-by-step flow
 
 ## Foodsoft translation instance
 To aid translators, a foodsoft instance for translators is setup on [heroku](http://www.heroku.com/).
@@ -24,5 +26,6 @@ Foodcoops may use a slightly modified version of foodsoft. They need their own l
 
 
 ## Related links
-* Issues: [bennibu/#84](https://github.com/foodcoops/foodsoft/issues/84) on i18n and English, [wvengen/#1](https://github.com/wvengen/foodsoft/issues/1) on Dutch
-* Foodsoft [translation notes](https://github.com/foodcoops/foodsoft/wiki/Translation-notes) 
+* Issues: [#84](https://github.com/foodcoops/foodsoft/issues/84) on i18n and English, [#31](https://github.com/foodcoops/foodsoft/issues/31) on cleaning i18n [wvengen/#1](https://github.com/wvengen/foodsoft/issues/1) on Dutch
+* [[Translation-notes]] and [[Translating-Templates]]
+* In old versions of foodsoft, the current language can be changed in application_controller.rb#147 (`I18n.locale = :en`).
