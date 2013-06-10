@@ -4,6 +4,7 @@ For user documentation see [[Doku]] (at the moment only in german, sorry).
 
 * [[foodsoft Developing Guidelines]]
 * [[Translation]] and how we manage that.
+* Who is actually using foodsoft - [[Users]]
 * Perhaps there is more, please see [Pages](_pages).
 
 We are using mailing-lists to communicate:
