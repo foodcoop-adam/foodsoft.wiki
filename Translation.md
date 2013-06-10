@@ -10,7 +10,7 @@ You can work on translations using [localeapp](http://www.localeapp.com/) in [pr
 Translating software can be tricky, as texts are often very short, sometimes with an unclear context. Please read the [translation notes](Translation-notes), and feel free to add to them.
 
 ## Developers
-Translations live in the files `config/locales/:lang.yml`. For some hints on moving from texts in templates to internationalized texts, please see [translating templates][Translating-templates].
+Translations live in the files `config/locales/:lang.yml`. For some hints on moving from texts in templates to internationalized texts, please see [translating templates](Translating-Templates).
 
 When adding a translation, please add them to localeapp too. This can be done by adding the keys manually (using `localeapp` or the web interface), or re-importing the whole file (but DO CHECK that you don't overwrite updated translations in localeapp!!!). Then pull changes so that the files contain what is returned from localeapp, which may have different whitespace and such than your edit. We'd like to keep it clean.
 
