@@ -4,7 +4,7 @@ For user documentation see [[Doku]] (at the moment only in german, sorry).
 
 * [[foodsoft Developing Guidelines]]
 * [[Translation]] and how we manage that.
-* Perhaps there is more, please see [Pages](https://github.com/wvengen/foodsoft/wiki/_pages).
+* Perhaps there is more, please see [Pages](_pages).
 * There are some wikis on other forks that might contain pages not present here. If you find them and they contain relevant information, please copy them to this wiki (with a reference to the original page) - [bennibu](https://github.com/bennibu/foodsoft/wiki/Home), [wvengen](https://github.com/wvengen/foodsoft/wiki/Home)
 
 We are using mailing-lists to communicate:
