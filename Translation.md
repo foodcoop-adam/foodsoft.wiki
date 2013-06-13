@@ -14,11 +14,10 @@ Translations live in the files `config/locales/:lang.yml`. For some hints on mov
 
 When adding a translation, please add them to localeapp too. This can be done by adding the keys manually (using `localeapp` or the web interface), or re-importing the whole file (but DO CHECK that you don't overwrite updated translations in localeapp!!!). Then pull changes so that the files contain what is returned from localeapp, which may have different whitespace and such than your edit. We'd like to keep it clean.
 
-**TODO** this need to be smoothed out in a no-fail step-by-step flow
+We're discussing about details on doing that [on our mailing list](http://foodsoft.51229.x6.nabble.com/Workflow-of-translations-if-adding-text-to-views-td58.html). **TODO** this need to be smoothed out in a no-fail step-by-step flow
 
 ## Foodsoft translation instance
-To aid translators, a foodsoft instance for translators is setup on [heroku](http://www.heroku.com/).
-(TODO expand this, incl. the launch and update script)
+To aid translators, a foodsoft instance for translators is setup on [heroku](http://www.heroku.com/). We need to solve [bug #128] first. (TODO expand this, incl. the launch and update script)
 
 ## Local foodcoop-specific translations
 Foodcoops may use a slightly modified version of foodsoft. They need their own localeapp project and heroku app.
