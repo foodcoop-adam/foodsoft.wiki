@@ -14,6 +14,6 @@ Foodsoft is intended to be used by non-profit food cooperatives. Who _is_ curren
   <tr>
     <td><a href="http://www.foodcoop.nl/">FoodCoop Amsterdam</a></td>
     <td>Amsterdam, NL</td>
-    <td><a href="https://github.com/foodcoops/foodsoft/tree/foodcoop-adam">foodcoop-adam</a></td>
+    <td><a href="https://github.com/foodcoop-adam/foodsoft/tree/foodcoop-adam">foodcoop-adam</a></td>
   </tr>
 </table>
