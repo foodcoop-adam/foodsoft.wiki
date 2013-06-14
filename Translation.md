@@ -5,7 +5,7 @@ Adapting software for multiple languages consists of three areas:
 2. **Localisation** (l10n) - supporting different number formats, currencies, date representations, etc.
 
 ## Translators
-You can work on translations using [localeapp](http://www.localeapp.com/) in [project 4867](http://www.localeapp.com/projects/4867) ([sign up](http://www.localeapp.com/users/sign_up) to edit). We're working on adding a special foodsoft installation for translation where these changes are immediately visible.
+You can work on translations using [localeapp](http://www.localeapp.com/) in [project 4867](http://www.localeapp.com/projects/4867) ([sign up](http://www.localeapp.com/users/sign_up) to edit). Translation updates from localeapp become almost immediately visible on a [special foodsoft installation](https://foodsoft-translation.herokuapp.com/) - you might need to wait a couple of seconds and reload to see your changes. Login with `admin`/`secret`.
 
 Translating software can be tricky, as texts are often very short, sometimes with an unclear context. Please read the [translation notes](Translation-notes), and feel free to add to them.
 
@@ -17,7 +17,7 @@ When adding a translation, please add them to localeapp too. This can be done by
 We're discussing about details on doing that [on our mailing list](http://foodsoft.51229.x6.nabble.com/Workflow-of-translations-if-adding-text-to-views-td58.html). **TODO** this need to be smoothed out in a no-fail step-by-step flow
 
 ## Foodsoft translation instance
-To aid translators, a foodsoft instance for translators is setup on [heroku](http://www.heroku.com/). You can login with `admin`/`secret`. Translations edited are visible live on that site (sometimes you need wait a couple of seconds and reload the page to see updates). 
+To aid translators, a foodsoft instance for translators is setup on [heroku](http://www.heroku.com/). At the moment this needs to be updated manually. From a clean tree, run `LOCALEAPP_KEY=1234567890abcdef script/heroku_deploy`. After some time, the instance is created/upated. See [script/heroku_deploy](https://github.com/foodcoops/foodsoft/blob/master/script/heroku_deploy) more more variables that can be set.
 
 ## Local foodcoop-specific translations
 Foodcoops may use a slightly modified version of foodsoft. They need their own localeapp project and heroku app.
