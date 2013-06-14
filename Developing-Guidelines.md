@@ -8,6 +8,8 @@ There are some guidelines for contributions:
 * Texts need to be internationalised (see [[Translation]]), supplied in at least one language (preferably English).
 * Please merge last changes on foodsoft master to your feature branch.
 
+Foodsoft maintainers, please look at [[merging pull requests]].
+
 ## Issue labels
 * **documentation**: issues regarding documentation of the development workflow or the actual product.
 * **easy to fix**: feature can be implemented without much experience in developing foodsoft - new developers can start here.
