@@ -17,7 +17,7 @@ When adding a translation, please add them to localeapp too. This can be done by
 We're discussing about details on doing that [on our mailing list](http://foodsoft.51229.x6.nabble.com/Workflow-of-translations-if-adding-text-to-views-td58.html). **TODO** this need to be smoothed out in a no-fail step-by-step flow
 
 ## Foodsoft translation instance
-To aid translators, a foodsoft instance for translators is setup on [heroku](http://www.heroku.com/). We need to solve [bug #128](https://github.com/foodcoops/foodsoft/issues/128) first. (TODO expand this, incl. the launch and update script)
+To aid translators, a foodsoft instance for translators is setup on [heroku](http://www.heroku.com/). You can login with `admin`/`secret`. Translations edited are visible live on that site (sometimes you need wait a couple of seconds and reload the page to see updates). 
 
 ## Local foodcoop-specific translations
 Foodcoops may use a slightly modified version of foodsoft. They need their own localeapp project and heroku app.
