@@ -2,7 +2,7 @@ Welcome to the foodsoft developer wiki! This is the place where you can get star
 
 For user documentation see [[Doku]] (at the moment only in german, sorry).
 
-* [[foodsoft Developing Guidelines]]
+* [[Developing Guidelines]]
 * [[Translation]] and how we manage that.
 * Who is actually using foodsoft - [[Users]]
 * Perhaps there is more, please see [Pages](_pages).
