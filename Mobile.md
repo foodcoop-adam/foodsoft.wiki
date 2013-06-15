@@ -1,3 +1,0 @@
-Let's discuss here the problems, when using the foodsoft from mobile devices. Let's start with the question: Which pages are the most important and should be optimized?
-
-1. **ordering page**: Problems: ...
