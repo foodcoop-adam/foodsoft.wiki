@@ -3,7 +3,6 @@ Welcome to the foodsoft developer wiki of Foodcoop Amsterdam! This is the place 
 * [Developing Guidelines](https://github.com/foodcoops/foodsoft/wiki/Developing-Guidelines) (upstream)
 * [Translation](https://github.com/foodcoops/foodsoft/wiki/Translation) (upstream)
 * Perhaps there is more, please see [Pages](_pages).
-
 * [[Developing]], how to use and update the foodcoop-adam infrastructure.
 * [[Foodcoop adaptations]], what we use as foodcoop-adam and how it relates to upstream.
 * [[Deployment]] of a virtual server, installation and configuration of foodsoft - production.
