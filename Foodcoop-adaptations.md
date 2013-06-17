@@ -5,7 +5,7 @@ The version of foodsoft we're running is at [foodcoop-adam](https://github.com/f
 * Public signup (branch [selfsignup](https://github.com/foodcoop-adam/foodsoft/tree/selfsignup))
 * Online payments (branch [onlinepay](https://github.com/foodcoop-adam/foodsoft/tree/onlinepay))
 * Import from different file formats (branch [multiimport](https://github.com/foodcoop-adam/foodsoft/tree/multiimport))
-* Rigorous user-interface changes (branch [uicleanup](https://github.com/foodcoop-adam/foodsoft/tree/uicleanp))
+* Rigorous user-interface changes (branch [uicleanup](https://github.com/foodcoop-adam/foodsoft/tree/uicleanup))
 * Some other small changes
 
 Please see [this document](https://docs.google.com/document/d/1RgnEOz-bds1fnwPOMhRbYHmwu62kZmQ2AJwppavBw8g/pub) as well.
