@@ -5,8 +5,9 @@ The version of foodsoft we're running is at [foodcoop-adam](https://github.com/f
 * Online payments (branch [onlinepay](https://github.com/foodcoop-adam/foodsoft/tree/onlinepay))
 * Import from different file formats (branch [multiimport](https://github.com/foodcoop-adam/foodsoft/tree/multiimport))
 * Rigorous user-interface changes (branch [uicleanup](https://github.com/foodcoop-adam/foodsoft/tree/uicleanup))
-* Some other small changes - these commits MUST be documented here!
+* Some other small changes - these changes MUST be documented here!
   * [5874a60](https://github.com/foodcoop-adam/foodsoft/commit/5874a60134fb3f91d26ae686153d1a65d252fbeb) include mollie iDEAL configuration for foodcoop
-  * [75d4aeb](https://github.com/foodcoop-adam/foodsoft/commit/75d4aeb3a5c70e665f66ce768bb0e86d3cf903b9) update README
+  * The file [config/app_config.yml(https://github.com/foodcoop-adam/foodsoft/blob/foodcoop-adam/config/app_config.yml)
+  * The file [README.md](ttps://github.com/foodcoop-adam/foodsoft/blob/foodcoop-adam/README.md)
 
 Please see [this document](https://docs.google.com/document/d/1RgnEOz-bds1fnwPOMhRbYHmwu62kZmQ2AJwppavBw8g/pub) as well.
