@@ -7,7 +7,7 @@ The version of foodsoft we're running is at [foodcoop-adam](https://github.com/f
 * Rigorous user-interface changes (branch [uicleanup](https://github.com/foodcoop-adam/foodsoft/tree/uicleanup))
 * Some other small changes - these changes MUST be documented here!
   * [5874a60](https://github.com/foodcoop-adam/foodsoft/commit/5874a60134fb3f91d26ae686153d1a65d252fbeb) include mollie iDEAL configuration for foodcoop
-  * The file [config/app_config.yml(https://github.com/foodcoop-adam/foodsoft/blob/foodcoop-adam/config/app_config.yml)
+  * The file [config/app_config.yml](https://github.com/foodcoop-adam/foodsoft/blob/foodcoop-adam/config/app_config.yml)
   * The file [README.md](ttps://github.com/foodcoop-adam/foodsoft/blob/foodcoop-adam/README.md)
 
 Please see [this document](https://docs.google.com/document/d/1RgnEOz-bds1fnwPOMhRbYHmwu62kZmQ2AJwppavBw8g/pub) as well.
