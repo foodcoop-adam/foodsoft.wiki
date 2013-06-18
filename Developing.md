@@ -26,6 +26,7 @@ Production **must** run the foodcoop branch. Only run code that you have tested 
 ```sh
 [foodsoft@order ~]$ cd foodsoft
 [foodsoft@order foodsoft]$ git pull
+[foodsoft@order foodsoft]$ rake assets:precompile
 [foodsoft@order foodsoft]$ touch tmp/restart.txt
 ```
 If the database definition was changed, you need to run database migrations after pulling:
