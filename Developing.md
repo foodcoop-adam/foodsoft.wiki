@@ -1,4 +1,4 @@
-The server `order.foodcoop.nl` is setup as explained in [[Deployment]], using [Passenger](https://www.phusionpassenger.com/download/#open_source) and [Apache](http://httpd.apache.org/) on [CentOS 6](http://www.centos.org/). Applications run as user `foodsoft`. There are two instances used by all:
+The server `order.foodcoop.nl` is setup as explained in [[Deployment]], using [Passenger](https://www.phusionpassenger.com/download/#open_source) and [Apache](http://httpd.apache.org/) on [CentOS 6](http://www.centos.org/). Applications run as user `foodsoft`. There are three instances used by all:
 * production - [`/foodsoft`](https://order.foodcoop.nl/foodsoft/f) - code `~foodsoft/foodsoft` - Apache `/etc/httpd/conf.d/foodsoft.conf` - production db
 * beta - [`/foodsoft-beta`](https://order.foodcoop.nl/foodsoft-beta/f) - code `~foodsoft/beta` - Apache `/etc/httpd/conf.d/foodsoft-beta.conf` - production db
 * test - [`/foodsoft-test`](https://order.foodcoop.nl/foodsoft-test/f) - code `~foodsoft/test` - Apache `/etc/httpd/conf.d/foodsoft-test.conf` - test db
