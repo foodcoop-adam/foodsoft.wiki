@@ -22,7 +22,7 @@ See also [[Foodcoop adaptations]].
 When you want to work on a more substantial feature (more than one or two commits), please create a feature branch yourself. This will make it possible later to contribute back to upstream.
 
 ## Updating production
-Production **must** run the foodcoop branch. Only run code that you have tested - preferably on the beta instance too.
+Production **must** run the foodcoop-adam branch. Only run code that you have tested - preferably on the beta instance too.
 ```sh
 [foodsoft@order ~]$ cd foodsoft
 [foodsoft@order foodsoft]$ git pull
