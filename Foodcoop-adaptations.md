@@ -5,9 +5,14 @@ The version of foodsoft we're running is at [foodcoop-adam](https://github.com/f
 * Online payments (branch [onlinepay](https://github.com/foodcoop-adam/foodsoft/tree/onlinepay))
 * Import from different file formats (branch [multiimport](https://github.com/foodcoop-adam/foodsoft/tree/multiimport))
 * Rigorous user-interface changes (branch [uicleanup](https://github.com/foodcoop-adam/foodsoft/tree/uicleanup))
-* Some other small changes - these changes MUST be documented here!
+* Some other small changes - these changes MUST be documented here! (for foodcoop-adam-new, at the moment)
+  * [0fa1800](https://github.com/foodcoop-adam/foodsoft/commit/0fa1800e9a958d4035d8ef452872fbec04e36115) hide admin navbar in payments too (because of merge uicleanup with onlinepay)
+  * [ac01a30](https://github.com/foodcoop-adam/foodsoft/commit/ac01a305cdbf2fad1f243d5e1d86a4aa936868f6) translate dutch locale name
   * [5874a60](https://github.com/foodcoop-adam/foodsoft/commit/5874a60134fb3f91d26ae686153d1a65d252fbeb) include mollie iDEAL configuration for foodcoop
-  * The file [config/app_config.yml](https://github.com/foodcoop-adam/foodsoft/blob/foodcoop-adam/config/app_config.yml)
   * The file [README.md](https://github.com/foodcoop-adam/foodsoft/blob/foodcoop-adam/README.md)
+
+To find out which commits are on foodcoop-adam, which aren't on other branches, make sure that you have all feature branches in your checkout of the repository, then run
+
+    for i in `git log --oneline --no-merges foodcoop-adam | cut -d' ' -f 1`; do git branch --contains "$i" | grep -q -v '\sfoodcoop-adam$' || git log -n1 --oneline $i; done
 
 Please see [this document](https://docs.google.com/document/d/1RgnEOz-bds1fnwPOMhRbYHmwu62kZmQ2AJwppavBw8g/pub) as well.
