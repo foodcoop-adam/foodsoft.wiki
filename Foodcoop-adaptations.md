@@ -11,7 +11,7 @@ The version of foodsoft we're running is at [foodcoop-adam](https://github.com/f
   * [5874a60](https://github.com/foodcoop-adam/foodsoft/commit/5874a60134fb3f91d26ae686153d1a65d252fbeb) include mollie iDEAL configuration for foodcoop
   * The file [README.md](https://github.com/foodcoop-adam/foodsoft/blob/foodcoop-adam/README.md)
 
-To find out which commits are on foodcoop-adam, which aren't on other branches, make sure that you have all feature branches in your checkout of the repository, then run
+To find out which commits are on foodcoop-adam, which aren't on other branches, make sure that you have all feature branches in your checkout of the repository, then run (see also [stackoverflow](http://stackoverflow.com/questions/1710894/using-git-show-all-commits-that-are-in-one-branch-but-not-the-others))
 
     for i in `git log --oneline --no-merges foodcoop-adam | cut -d' ' -f 1`; do
       git branch --contains "$i" | grep -q -v '\sfoodcoop-adam$' || git log -n1 --oneline $i;
