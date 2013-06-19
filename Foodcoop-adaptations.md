@@ -13,6 +13,8 @@ The version of foodsoft we're running is at [foodcoop-adam](https://github.com/f
 
 To find out which commits are on foodcoop-adam, which aren't on other branches, make sure that you have all feature branches in your checkout of the repository, then run
 
-    for i in `git log --oneline --no-merges foodcoop-adam | cut -d' ' -f 1`; do git branch --contains "$i" | grep -q -v '\sfoodcoop-adam$' || git log -n1 --oneline $i; done
+    for i in `git log --oneline --no-merges foodcoop-adam | cut -d' ' -f 1`; do
+      git branch --contains "$i" | grep -q -v '\sfoodcoop-adam$' || git log -n1 --oneline $i;
+    done
 
 Please see [this document](https://docs.google.com/document/d/1RgnEOz-bds1fnwPOMhRbYHmwu62kZmQ2AJwppavBw8g/pub) as well.
