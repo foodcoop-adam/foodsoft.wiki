@@ -9,6 +9,7 @@ The version of foodsoft we're running is at [foodcoop-adam](https://github.com/f
   * [0fa1800](https://github.com/foodcoop-adam/foodsoft/commit/0fa1800e9a958d4035d8ef452872fbec04e36115) hide admin navbar in payments too (because of merge uicleanup with onlinepay)
   * [ac01a30](https://github.com/foodcoop-adam/foodsoft/commit/ac01a305cdbf2fad1f243d5e1d86a4aa936868f6) translate dutch locale name
   * [5874a60](https://github.com/foodcoop-adam/foodsoft/commit/5874a60134fb3f91d26ae686153d1a65d252fbeb) include mollie iDEAL configuration for foodcoop
+  * [fc82fd3](https://github.com/foodcoop-adam/foodsoft/commit/fc82fd3e2b52020748eb665883028fddfe715731) always create ordergroup with user
   * The file [README.md](https://github.com/foodcoop-adam/foodsoft/blob/foodcoop-adam/README.md)
 
 To find out which commits are on foodcoop-adam, which aren't on other branches, make sure that you have all feature branches in your checkout of the repository, then run (see also [stackoverflow](http://stackoverflow.com/questions/1710894/using-git-show-all-commits-that-are-in-one-branch-but-not-the-others))
