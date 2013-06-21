@@ -126,3 +126,8 @@ Since this web application uses passwords and is about money as well, we really 
   and check that in the plain http configuration, `/path/to/foodsoft/public` is declared _outside_ of the the VirtualHost.
 * Configure foodsoft to require ssl by enabling `config.force_ssl` in `config/environments/production.rb`.
 * Restart web server: `service httpd restart`
+
+## Foodsoft configuration changes
+Most default foodsoft configuration settings are ok. Still, we have some changes, some of which are due to us having multiple foodsoft installations on a single host using a path.
+* `config/app_config.yml`, the default app config file
+* `config/initializers/session_store.rb` - add `domain: 'order.foodcoop.nl', path: '/foodsoft/'` to the session_store (cookie-based) (change path according to instance path)
