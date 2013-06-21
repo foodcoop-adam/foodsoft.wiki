@@ -130,4 +130,5 @@ Since this web application uses passwords and is about money as well, we really 
 ## Foodsoft configuration changes
 Most default foodsoft configuration settings are ok. Still, we have some changes, some of which are due to us having multiple foodsoft installations on a single host using a path.
 * `config/app_config.yml`, the default app config file
-* `config/initializers/session_store.rb` - add `domain: 'order.foodcoop.nl', path: '/foodsoft/'` to the session_store (cookie-based) (change path according to instance path)
+* `config/initializers/session_store.rb` - add `domain: 'order.foodcoop.nl', path: '/foodsoft'` to the session_store (cookie-based) (change path according to instance path)
+* `config/initializers/production.rb` - check online payment settings
