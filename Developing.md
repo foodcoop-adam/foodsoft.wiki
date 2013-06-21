@@ -2,8 +2,9 @@ The server `order.foodcoop.nl` is setup as explained in [[Deployment]], using [P
 * production - [`/foodsoft`](https://order.foodcoop.nl/foodsoft/f) - code `~foodsoft/foodsoft` - Apache `/etc/httpd/conf.d/foodsoft.conf` - production db
 * beta - [`/foodsoft-beta`](https://order.foodcoop.nl/foodsoft-beta/f) - code `~foodsoft/beta` - Apache `/etc/httpd/conf.d/foodsoft-beta.conf` - production db
 * test - [`/foodsoft-test`](https://order.foodcoop.nl/foodsoft-test/f) - code `~foodsoft/test` - Apache `/etc/httpd/conf.d/foodsoft-test.conf` - test db
+* and [phpMyAdmin](https://order.foodcoop.nl/phpMyAdmin) for direct database access (you need a personal login)
 
-Be careful when using the production database! 
+Be careful when using the production database!
 
 Beta is set to not cache resources, so it is an option to try out some changes. Please note that we might want supply this url to some members to test new functionality. For now, feel free. To visit the beta instance, use `/foodsoft-beta/f/` as the url path (forgetting `/f` redirects to a wrong location).
 
