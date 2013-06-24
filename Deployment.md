@@ -132,3 +132,7 @@ Most default foodsoft configuration settings are ok. Still, we have some changes
 * `config/app_config.yml`, the default app config file
 * `config/initializers/session_store.rb` - add `domain: 'order.foodcoop.nl', path: '/foodsoft'` to the session_store (cookie-based) (change path according to instance path)
 * `config/initializers/production.rb` - check online payment settings
+
+## Performance tuning
+* Enable [gzip compression](http://howtounix.info/howto/Apache-gzip-compression-with-mod_deflate), this can save some tenths of seconds (I guess more on mobile) - `/etc/httpd/conf.d/gzip.conf`
+* ...database?
