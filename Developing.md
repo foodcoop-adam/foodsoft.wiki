@@ -12,11 +12,10 @@ Some developers do not have Ruby on Rails running on their computer, I suggest t
 
 ## Branches
 We work on several branches.
-* `master` - this is where all the work ends up; we try to keep it stable
+* `master` - Foodcoop Amsterdam's branch = merge of feature branches + some small extra patches. We try to keep this stable.
 * `multiimport` - feature branch with improvements in the product import functionality
 * `selfsignup` - feature branch allowing users to signup from the web
 * `uicleanup` - feature branch with user-interface cleanup for foodcoop-adam (see issue [#10](https://github.com/wvengen/foodsoft/issues/10))
-* `foodcoop-adam` - Foodcoop Amsterdam's branch = merge of feature branches + some small extra patches
 
 See also [[Foodcoop adaptations]].
 
