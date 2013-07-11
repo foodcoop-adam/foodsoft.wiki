@@ -10,8 +10,8 @@ The version of foodsoft we're running is at [foodcoop-adam](https://github.com/f
   * [ac01a30](https://github.com/foodcoop-adam/foodsoft/commit/ac01a305cdbf2fad1f243d5e1d86a4aa936868f6) translate dutch locale name
   * [5874a60](https://github.com/foodcoop-adam/foodsoft/commit/5874a60134fb3f91d26ae686153d1a65d252fbeb) include mollie iDEAL configuration for foodcoop
   * [fc82fd3](https://github.com/foodcoop-adam/foodsoft/commit/fc82fd3e2b52020748eb665883028fddfe715731) always create ordergroup with user
-  * `foodcoop-adam-new` [0d48fce](https://github.com/foodcoop-adam/foodsoft/commit/0d48fce), [bcf33d9](https://github.com/foodcoop-adam/foodsoft/commit/bcf33d9) membership payment ui updates
-  * `foodcoop-adam-new` [1e04806](https://github.com/foodcoop-adam/foodsoft/commit/1e04806) only show articles with nonzero quantities in group_order (plan to merge in other branch)
+  * [0d48fce](https://github.com/foodcoop-adam/foodsoft/commit/0d48fce), [bcf33d9](https://github.com/foodcoop-adam/foodsoft/commit/bcf33d9) membership payment ui updates
+  * [1e04806](https://github.com/foodcoop-adam/foodsoft/commit/1e04806) only show articles with nonzero quantities in group_order (plan to merge in other branch)
   * The file [README.md](https://github.com/foodcoop-adam/foodsoft/blob/foodcoop-adam/README.md)
 
 To find out which commits are on master that aren't on other branches, make sure that you have all feature branches in your checkout of the repository, then run (see also [stackoverflow](http://stackoverflow.com/questions/1710894/using-git-show-all-commits-that-are-in-one-branch-but-not-the-others))
