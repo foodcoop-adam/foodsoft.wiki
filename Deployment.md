@@ -20,7 +20,6 @@ We're using a CentOS 6 virtual machine at leaseweb.de to host a foodsoft instanc
     ```sh
     git clone https://github.com/foodcoops/foodsoft.git
     cd foodsoft
-    git checkout foodcoop-adam
     ```
   and setup according to instructions.
 * Install MySQL server, to be used for at least the production database
