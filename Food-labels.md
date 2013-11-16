@@ -14,6 +14,7 @@ _WLD_, _BAP_, _ASC_, _IMO_, _KIE_, _WIL_
 
 * [Keukermerken (voedingscentrum)](http://www.voedingscentrum.nl/encyclopedie/keurmerken.aspx)
 * [Milieucentraal over keurmerken](http://www.milieucentraal.nl/thema%27s/thema-2/keurmerken-labels-en-logos/)
+* [Europa: logo en etikettering](http://ec.europa.eu/agriculture/organic/consumer-confidence/logo-labelling_nl)
 
 # Global
 * [Organic-Bio labels](http://www.organic-bio.com/en/labels/)
