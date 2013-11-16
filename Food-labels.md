@@ -2,7 +2,7 @@ There is a growing number of food certification labels. To make informed choices
 
 # The Netherlands
 
-In the current database, we've found the following labels:
+In the current database, we've found the following labels:  
 _Bio(logisch)_,
 [_Dem(eter)_](http://www.stichtingdemeter.nl/),
 [_EKO_](http://www.eko-keurmerk.nl/),
