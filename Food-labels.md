@@ -1,0 +1,21 @@
+There is a growing number of food certification labels. To make informed choices on sustainability, it's important to have this product information available easily and clearly.
+
+# The Netherlands
+
+In the current database, we've found the following labels:
+_Bio(logisch)_,
+[_Dem(eter)_](http://www.stichtingdemeter.nl/),
+[_EKO_](http://www.eko-keurmerk.nl/),
+[_BD_](http://www.bdvereniging.nl/),
+[_BDIH_](http://www.bdih.de/),
+[_NaTrue_](http://www.natrue.org/),
+[_MSC_](http://www.msc.org/),
+_WLD_, _BAP_, _ASC_, _IMO_, _KIE_, _WIL_
+
+* [Keukermerken (voedingscentrum)](http://www.voedingscentrum.nl/encyclopedie/keurmerken.aspx)
+* [Milieucentraal over keurmerken](http://www.milieucentraal.nl/thema%27s/thema-2/keurmerken-labels-en-logos/)
+
+# Global
+* [Organic-Bio labels](http://www.organic-bio.com/en/labels/)
+* [Ecolabel index](http://www.ecolabelindex.com/ecolabels/)
+* [Esme labels](http://ouresme.com/info-labels.php)
