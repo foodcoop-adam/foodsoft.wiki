@@ -1,4 +1,4 @@
-We're using a CentOS 6 virtual machine at leaseweb.de to host a foodsoft instance. This page is a log of  things that were needed to get a deployed website.
+We're using a CentOS 6 virtual machine at leaseweb.de to host a foodsoft instance. This page is a log of  things that were needed to get a deployed website. There's also a page on [deployment on Debian](Deployment-%28Debian%29)
 
 ## General system setup
 * Creation of users, public-key ssh access.
