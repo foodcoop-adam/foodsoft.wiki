@@ -1,1 +1,20 @@
 We're using a Debian virtual machine at greenhost.nl to host foodsoft instances. This page is a log of things there were needed to get a deployed website. There's also a page on [deployment on CentOS](Deployment-%28CentOS%29)
+
+# General system setup
+
+* Creation of users, public-key ssh access (disabled ssh password authentication)
+
+# Ruby setup
+
+* Multi-user [RVM](http://rvm.io/rvm/install) install need to run as _normal user_ using `sudo`
+    ```sh
+    sudo apt-get install curl bzip2 git subversion
+    \curl -sSL https://get.rvm.io | sudo bash -s stable
+    ```
+* Disable installation of documentation, add to `/etc/gemrc` (from [here](http://wiki.phys.ethz.ch/readme/install_rvm_ruby_and_rails)):
+    ```
+    gem: --no-rdoc --no-ri
+    ```
+
+
+
