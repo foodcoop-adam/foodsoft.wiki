@@ -1,0 +1,1 @@
+We're using a Debian virtual machine at greenhost.nl to host foodsoft instances. This page is a log of things there were needed to get a deployed website. There's also a page on [deployment on CentOS](Deployment-%28CentOS%29)
