@@ -16,5 +16,7 @@ We're using a Debian virtual machine at greenhost.nl to host foodsoft instances.
     gem: --no-rdoc --no-ri
     ```
 
+* Install Ruby: `rvm install 1.9.3`, this will install it for all users.
+
 
 
