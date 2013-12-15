@@ -4,7 +4,8 @@ Welcome to the foodsoft developer wiki of Foodcoop Amsterdam! This is the place 
 * [Translation](https://github.com/foodcoops/foodsoft/wiki/Translation) (upstream)
 * [[Developing]], how to use and update the foodcoop-adam infrastructure.
 * [[Foodcoop adaptations]], what we use as foodcoop-adam and how it relates to upstream.
-* [[Deployment]] of a virtual server, installation and configuration of foodsoft - production.
+* Deployment of a virtual server, installation and configuration of foodsoft - production. For
+  [CentOS](Deployment-%28CentOS%29) and [Debian](Deployment-%28Debian%29).
 * [[Food labels]] and ratings
 * Mailing-lists
   * general foodsoft, see [here](https://github.com/foodcoops/foodsoft/wiki)
