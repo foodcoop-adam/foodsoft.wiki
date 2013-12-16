@@ -20,7 +20,7 @@ We're using a Debian virtual machine at greenhost.nl to host foodsoft instances.
 
 # Apache setup
 
-* `apt-get install apache2-mpm-prefork apache2-prefork-dev`
+* `apt-get install apache2-mpm-worker`
 * [install Passenger](http://www.modrails.com/documentation/Users%20guide%20Apache.html#install_on_debian_ubuntu) from its apt repository
     ```sh
     apt-get install apt-transport-https
