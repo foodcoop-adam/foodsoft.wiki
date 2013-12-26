@@ -3,6 +3,7 @@ We're using a Debian virtual machine at greenhost.nl to host foodsoft instances.
 # General system setup
 
 * Creation of users, public-key ssh access (disabled ssh password authentication)
+* Set hostname
 
 # Ruby setup
 
@@ -28,6 +29,14 @@ We're using a Debian virtual machine at greenhost.nl to host foodsoft instances.
     apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 561F9B9CAC40B2F7
     apt-get install apache2-mpm-worker libapache2-mod-passenger
     ```
+* Disable cgi-bin, set `ServerName`, set `ServerAdmin`
+* Setup SSL
+  * Get certificate, e.g. from [gogetssl](http://www.gogetssl.com/domain-validation/comodo-positive-ssl/) (PositiveSSL), save key and file e.g. in `/etc/ssl/private'. Check permissions!
+  * `a2enmod ssl && a2ensite default-ssl`
+  * Store chain in separate file, in reverse order, without certificate (explained [here](https://support.comodo.com/index.php?_m=knowledgebase&_a=viewarticle&kbarticleid=1209))
+  * Set `SSLCertificateFile`, `SSLCertificateKeyFile` and `SSLCertificateChainFile` (in `/etc/sites-enabled/default-ssl`)
+  * check configuration at [SSL Labs](https://www.ssllabs.com/ssltest/) (or at [gogetssl](https://www.gogetssl.com/check-ssl-installation/))
+* 
 
 TODO
 * Apache config
