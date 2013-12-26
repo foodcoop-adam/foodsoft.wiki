@@ -30,9 +30,9 @@ We're using a Debian virtual machine at greenhost.nl to host foodsoft instances.
     apt-get install apache2-mpm-worker libapache2-mod-passenger
     ```
 * Disable cgi-bin (comment lines) in `/etc/apache2/sites-available/default` and `default-ssl`
-* set `ServerName`, set `ServerAdmin` in `/etc/apache2/sites-available/default` (globally, outside `VirtualHost)
+* set `ServerName`, set `ServerAdmin` in `/etc/apache2/sites-available/default` (globally, outside `VirtualHost`)
 * Setup SSL
-  * Get certificate, e.g. from [gogetssl](http://www.gogetssl.com/domain-validation/comodo-positive-ssl/) (PositiveSSL), save key and file e.g. in `/etc/ssl/private'. Check permissions!
+  * Get certificate, e.g. from [gogetssl](http://www.gogetssl.com/domain-validation/comodo-positive-ssl/) (PositiveSSL), save key and file e.g. in `/etc/ssl/private`. Check permissions!
   * `a2enmod ssl && a2ensite default-ssl`
   * Store chain in separate file, in reverse order, without certificate (explained [here](https://support.comodo.com/index.php?_m=knowledgebase&_a=viewarticle&kbarticleid=1209))
   * Set `SSLCertificateFile`, `SSLCertificateKeyFile` and `SSLCertificateChainFile` (in `/etc/sites-enabled/default-ssl`)
