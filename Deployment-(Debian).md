@@ -39,7 +39,7 @@ We're using a Debian virtual machine at greenhost.nl to host foodsoft instances.
   * check configuration at [SSL Labs](https://www.ssllabs.com/ssltest/) (or at [gogetssl](https://www.gogetssl.com/check-ssl-installation/))
   * redirect all to https in http config: `Redirect permanent / https://order.foodcoop.nl/`
 * Setup administration area in `/etc/apache2/sites-available/default-ssl`
-      ```
+      ```httpd.conf
       ## Administration tools
       <Location /admin>
          AllowOverride None
@@ -81,6 +81,16 @@ We're using a Debian virtual machine at greenhost.nl to host foodsoft instances.
     OnlyFiles="/abcdefg"
     ```
 * Update cronjob in `/etc/cron.d/awstats` and replace user `www-data` with `awstats`.
+* Add Apache config in `default-ssl`
+    ```httpd.conf
+    Alias /admin/awstats/icon/ /usr/share/awstats/icon/
+    Alias /admin/awstats/classes/ /usr/share/java/awstats/
+    Alias /admin/awstats /var/cache/awstats
+    <Location /admin/awstats>
+            Options +Indexes
+            DirectoryIndex index.html index.en.html
+    </Location>
+    ```
 
 TODO
 * Apache config
