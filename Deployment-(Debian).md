@@ -38,11 +38,25 @@ We're using a Debian virtual machine at greenhost.nl to host foodsoft instances.
   * Set `SSLCertificateFile`, `SSLCertificateKeyFile` and `SSLCertificateChainFile` (in `/etc/sites-enabled/default-ssl`)
   * check configuration at [SSL Labs](https://www.ssllabs.com/ssltest/) (or at [gogetssl](https://www.gogetssl.com/check-ssl-installation/))
   * redirect all to https in http config: `Redirect permanent / https://order.foodcoop.nl/`
+* Setup administration area in `/etc/apache2/sites-available/default-ssl`
+
+      ## Administration tools
+      <Location /admin>
+         AllowOverride None
+         AuthType Basic
+         AuthName "Admin Tools"
+         AuthUserFile "/etc/apache2/adminusers.htpasswd"
+         Require valid-user
+      </Location>
+      <Location /admin/server-status>
+         SetHandler server-status
+      </Location>
+
+  * Tweak server-status in `/etc/apache2/mods-enabled/status.conf` (disable default!)
 * 
 
 TODO
 * Apache config
-* SSL
 * MySQL
 * foodsoft
 * firewall
