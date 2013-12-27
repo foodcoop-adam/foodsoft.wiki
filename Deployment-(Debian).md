@@ -70,7 +70,7 @@ We're using a Debian virtual machine at greenhost.nl to host foodsoft instances.
     ```awstats
     EnableLockForUpdate=1
     CreateDirIfNotExists=1
-    SiteDomain=""
+    SiteDomain="order.foodcoop.nl"
     DirIcons="/admin/awstats/icon"
     AllowFullYearView=1
     ```
