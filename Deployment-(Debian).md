@@ -56,6 +56,32 @@ We're using a Debian virtual machine at greenhost.nl to host foodsoft instances.
   * Tweak server-status in `/etc/apache2/mods-enabled/status.conf` (disable default!)
 * 
 
+## Webstats
+
+* Install awstats and setup users - according to [here](https://wiki.koumbit.net/AwstatsConfiguration):
+    ```sh
+    apt-get install --install-suggests awstats
+    addgroup --system awstats
+    adduser --system --home /var/lib/awstats --disabled-password --disabled-login --ingroup awstats awstats
+    adduser awstats adm
+    chown -R awstats:awstats /var/lib/awstats/ /var/cache/awstats
+    ```
+* Setup default AWStats configuration in `/etc/awstats/awstats.conf.local`:
+    ```awstats
+    EnableLockForUpdate=1
+    CreateDirIfNotExists=1
+    SiteDomain=""
+    DirIcons="/admin/awstats/icon"
+    AllowFullYearView=1
+    ```
+* For each host, create a corresponding configuration file:
+    ```awstats
+    Include "/etc/awstats/awstats.conf"
+    SiteDomain="order.foodcoop.nl"
+    OnlyFiles="/abcdefg"
+    ```
+* Update cronjob in `/etc/cron.d/awstats` and replace user `www-data` with `awstats`.
+
 TODO
 * Apache config
 * MySQL
