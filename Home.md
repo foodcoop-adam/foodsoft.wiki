@@ -10,5 +10,5 @@ Welcome to the foodsoft developer wiki of Foodcoop Amsterdam! This is the place 
 * Mailing-lists
   * general foodsoft, see [here](https://github.com/foodcoops/foodsoft/wiki)
   * A closed mailing-list for our operations team: [foodsoft-adam-ops](http://foodsoft.51229.x6.nabble.com/foodsoft-adam-ops-f6.html)
-* The [website](http://www.foodcoop.nl/) of Foodcoop Amsterdam
+* The [website](http://www.foodcoopamsterdam.nl/) of Foodcoop Amsterdam
 * Perhaps there is more, please see [Pages](https://github.com/foodcoop-adam/foodsoft/wiki/_pages).
