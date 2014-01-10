@@ -1,10 +1,10 @@
 At [Foodcoop Amsterdam](http://www.foodcoop.nl/) we have some differences with the way things happen at the German sites using this software. This page is here to describe them, and track progress. There is another page for [[Deployment]] notes.
 
 The version of foodsoft we're running is at [foodcoop-adam](https://github.com/foodcoops-adam/foodsoft). Changes we have with respect to [upstream](https://github.com/foodcoops/foodsoft/master) (at the time of writing):
-* Public signup (branch [selfsignup](https://github.com/foodcoop-adam/foodsoft/tree/selfsignup))
-* Online payments (branch [onlinepay](https://github.com/foodcoop-adam/foodsoft/tree/onlinepay))
-* Import from different file formats (branch [multiimport](https://github.com/foodcoop-adam/foodsoft/tree/multiimport))
-* Rigorous user-interface changes (branch [uicleanup](https://github.com/foodcoop-adam/foodsoft/tree/uicleanup))
+* Public signup plugin (branch [selfsignup](https://github.com/foodcoop-adam/foodsoft/tree/plugin-signup))
+* Online payments (see payments plugins in `lib/`)
+* ~~Import from different file formats (branch [multiimport](https://github.com/foodcoop-adam/foodsoft/tree/multiimport))~~
+* Rigorous user-interface changes
 * Some other small changes - these changes are prefably be documented here! (for master)
   * [0fa1800](https://github.com/foodcoop-adam/foodsoft/commit/0fa1800e9a958d4035d8ef452872fbec04e36115) hide admin navbar in payments too (because of merge uicleanup with onlinepay)
   * [ac01a30](https://github.com/foodcoop-adam/foodsoft/commit/ac01a305cdbf2fad1f243d5e1d86a4aa936868f6) translate dutch locale name
