@@ -97,3 +97,4 @@ TODO
 * MySQL
 * foodsoft
 * firewall
+* [resque-web](https://github.com/kennethkalmer/resque-web-passenger)
