@@ -102,3 +102,4 @@ TODO
 * foodsoft
 * firewall
 * [resque-web](https://github.com/kennethkalmer/resque-web-passenger)
+* after some time, [mysqltuner](http://packages.debian.org/squeeze/mysqltuner)
