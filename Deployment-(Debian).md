@@ -4,6 +4,10 @@ We're using a Debian virtual machine at greenhost.nl to host foodsoft instances.
 
 * Creation of users, public-key ssh access (disabled ssh password authentication)
 * Set hostname
+* Setup firewall
+  * `apt-get install iptables-persistent`
+  * edit `/etc/iptables/rules.v[46]`, e.g. see [here](http://www.microhowto.info/howto/make_the_configuration_of_iptables_persistent_on_debian.html)
+  * for IPv6, you can use `icmp6-adm-prohibited` instead of `icmp-host-prohibited`
 
 # Ruby setup
 
