@@ -96,10 +96,29 @@ We're using a Debian virtual machine at greenhost.nl to host foodsoft instances.
     </Location>
     ```
 
+# Mysql & Redis
+
+* `apt-get install mysql-server redis-server`
+* set complex root password, create /root/.my.cnf (proper permissions!)
+
+    ```my.cnf
+    [client]
+    user = root
+    password = very_complex_mysql_root_passwd
+    ```
+
+# Foodsoft deployment
+
+
+## Resque-web deployment
+
+It can be useful to keep an eye on the Resque queues.
+
+* TODO [resque-web](https://github.com/kennethkalmer/resque-web-passenger)
+* using rack on passenger
+* in admin, protected
+
 TODO
 * Apache config
-* MySQL
 * foodsoft
-* firewall
-* [resque-web](https://github.com/kennethkalmer/resque-web-passenger)
 * after some time, [mysqltuner](http://packages.debian.org/squeeze/mysqltuner)
