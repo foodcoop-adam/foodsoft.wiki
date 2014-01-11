@@ -58,7 +58,11 @@ We're using a Debian virtual machine at greenhost.nl to host foodsoft instances.
       ```
 
   * Tweak server-status in `/etc/apache2/mods-enabled/status.conf` (disable default!)
-* 
+* Use default rvm Ruby for passenger, create `/etc/apache2/conf.d/passenger.conf`:
+
+    ```httpd.conf
+    PassengerDefaultRuby /usr/local/rvm/wrappers/default/ruby
+    ```
 
 ## Webstats
 
@@ -99,24 +103,44 @@ We're using a Debian virtual machine at greenhost.nl to host foodsoft instances.
 # Mysql & Redis
 
 * `apt-get install mysql-server redis-server`
-* set complex root password, create /root/.my.cnf (proper permissions!)
+* Set complex root password, create /root/.my.cnf (proper permissions!)
 
     ```my.cnf
     [client]
     user = root
     password = very_complex_mysql_root_passwd
     ```
+* Install [resque-web](https://github.com/kennethkalmer/resque-web-passenger) to monitor resque queues
+    * Install using GIT
+
+      ```sh
+      cd /usr/local
+      git clone https://github.com/wvengen/resque-web-passenger.git
+      rm -f resque-web-passenger/.rvmrc
+      addgroup --system resque-web
+      adduser --system --home /usr/local/resque-web-passenger --disabled-password --disabled-login --ingroup resque-web resque-web
+      adduser resque-web rvm
+      chown resque-web:resque-web tmp
+      ```
+
+    * then, as normal user in same dir, run `rvmsudo bundle install`
+    * add to apache config in `/etc/apache2/sites-available/default-ssl`
+
+      ```httpd.conf
+      # resque-web
+      Alias /admin/resque-web /usr/local/resque-web-passenger/public
+      <Location /admin/resque-web>
+              PassengerUser resque-web
+              PassengerBaseURI /admin/resque-web
+              PassengerAppRoot /usr/local/resque-web-passenger
+      </Location>
+      <Directory /usr/local/resque-web-passenger/public>
+              Options -MultiViews
+      </Directory>
+      ```
+
 
 # Foodsoft deployment
-
-
-## Resque-web deployment
-
-It can be useful to keep an eye on the Resque queues.
-
-* TODO [resque-web](https://github.com/kennethkalmer/resque-web-passenger)
-* using rack on passenger
-* in admin, protected
 
 TODO
 * Apache config
