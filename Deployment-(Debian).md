@@ -142,6 +142,21 @@ We're using a Debian virtual machine at greenhost.nl to host foodsoft instances.
 
 # Foodsoft deployment
 
+* Create a user foodsoft will run as, and a deployment user
+
+   ```sh
+   adduser --disabled-password --disabled-login --group foodsoft
+   adduser --disabled-password foodsoft
+   adduser deploy foodsoft
+   mkdir /home/foodsoft/apps
+   chown foodsoft:foodsoft /home/foodsoft/apps
+   chmod g+ws /home/foodsoft/apps
+   ```
+
+  And setup the ssh authorized keys (e.g. see [here](http://capistranorb.com/documentation/getting-started/authentication-and-authorisation/)).
+
+* 
+
 TODO
 * Apache config
 * foodsoft
