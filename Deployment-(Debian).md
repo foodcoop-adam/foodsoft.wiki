@@ -148,16 +148,28 @@ We're using a Debian virtual machine at greenhost.nl to host foodsoft instances.
    adduser --disabled-password --disabled-login --group foodsoft
    adduser --disabled-password foodsoft
    adduser deploy foodsoft
-   mkdir /home/foodsoft/apps
-   chown foodsoft:foodsoft /home/foodsoft/apps
-   chmod g+ws /home/foodsoft/apps
+   mkdir -p /www/apps
+   chmod -R g+ws /www
+   chown -R root:deploy /www
    ```
 
   And setup the ssh authorized keys (e.g. see [here](http://capistranorb.com/documentation/getting-started/authentication-and-authorisation/)).
 
-* 
+* Install dependencies for gems:
+
+   ```sh
+   apt-get install libmysqlclient-dev libcurl3-dev libxml2-dev libxslt-dev libffi-dev libreadline-dev
+   ```
+
+* Allow deploy user to create new users and databases (for first-time setup)
+  * create deploy sql user, store login in his `~/.my.cnf` under `[client]`
+  * grant sql grant and create to the deploy user
+  * allow to sudo to `foodsoft` (for running resque), add this in `/etc/sudoers.d/deploy`
+
+   ```sudoers
+   deploy   ALL=(foodsoft) NOPASSWD: ALL
+   ```
 
 TODO
-* Apache config
-* foodsoft
+* Apache config for foodsoft
 * after some time, [mysqltuner](http://packages.debian.org/squeeze/mysqltuner)
