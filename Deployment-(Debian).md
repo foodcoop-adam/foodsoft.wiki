@@ -81,6 +81,7 @@ We're using a Debian virtual machine at greenhost.nl to host foodsoft instances.
     SiteDomain="order.foodcoop.nl"
     DirIcons="/admin/awstats/icon"
     AllowFullYearView=1
+    LogFormat=1
     ```
 * For each host, create a corresponding configuration file:
     ```awstats
