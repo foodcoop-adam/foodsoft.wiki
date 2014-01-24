@@ -87,7 +87,7 @@ We're using a Debian virtual machine at greenhost.nl to host foodsoft instances.
     ```awstats
     Include "/etc/awstats/awstats.conf"
     SiteDomain="order.foodcoop.nl"
-    OnlyFiles="/abcdefg"
+    OnlyFiles="REGEX[democoop\/]"
     ```
 * Update cronjob in `/etc/cron.d/awstats` and replace user `www-data` with `awstats`.
 * Add Apache config in `default-ssl`
