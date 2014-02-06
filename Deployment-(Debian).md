@@ -8,6 +8,7 @@ We're using a Debian virtual machine at greenhost.nl to host foodsoft instances.
   * `apt-get install iptables-persistent`
   * edit `/etc/iptables/rules.v[46]`, e.g. see [here](http://www.microhowto.info/howto/make_the_configuration_of_iptables_persistent_on_debian.html)
   * for IPv6, you can use `icmp6-adm-prohibited` instead of `icmp-host-prohibited`
+* Be able to send mail, `apt-get install postfix` configure as internet site
 
 # Ruby setup
 
