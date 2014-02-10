@@ -10,8 +10,7 @@ In the current database, we've found the following labels:
 [_BDIH_](http://www.bdih.de/),
 [_NaTrue_](http://www.natrue.org/),
 [_MSC_](http://www.msc.org/),
-_WLD_, _BAP_, _ASC_, _IMO_, _KIE_, _WIL_
-
+_WLD_, _BAP_, _ASC_, _IMO_, _KIE_, _WIL_  
 [_CCPAE_](http://www.ccpae.org/) (Spanish Bio)
 
 * [Keukermerken (voedingscentrum)](http://www.voedingscentrum.nl/encyclopedie/keurmerken.aspx)
