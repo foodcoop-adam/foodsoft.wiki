@@ -12,6 +12,8 @@ In the current database, we've found the following labels:
 [_MSC_](http://www.msc.org/),
 _WLD_, _BAP_, _ASC_, _IMO_, _KIE_, _WIL_
 
+[_CCPAE_](http://www.ccpae.org/) (Spanish Bio)
+
 * [Keukermerken (voedingscentrum)](http://www.voedingscentrum.nl/encyclopedie/keurmerken.aspx)
 * [Milieucentraal over keurmerken](http://www.milieucentraal.nl/thema%27s/thema-2/keurmerken-labels-en-logos/)
 * [Europa: logo en etikettering](http://ec.europa.eu/agriculture/organic/consumer-confidence/logo-labelling_nl)
