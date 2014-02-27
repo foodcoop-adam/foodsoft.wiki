@@ -24,3 +24,6 @@ _WLD_, _BAP_, _ASC_, _IMO_, _KIE_, _WIL_
 * [Organic-Bio labels](http://www.organic-bio.com/en/labels/)
 * [Ecolabel index](http://www.ecolabelindex.com/ecolabels/)
 * [Esme labels](http://ouresme.com/info-labels.php)
+
+# See also
+* http://www.fairphone.com/2014/02/21/defining-sustainable-choices-can-we-rely-on-certification/
