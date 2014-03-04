@@ -9,6 +9,7 @@ We're using a Debian virtual machine at greenhost.nl to host foodsoft instances.
   * edit `/etc/iptables/rules.v[46]`, e.g. see [here](http://www.microhowto.info/howto/make_the_configuration_of_iptables_persistent_on_debian.html)
   * for IPv6, you can use `icmp6-adm-prohibited` instead of `icmp-host-prohibited`
 * Be able to send mail, `apt-get install postfix` configure as internet site
+* In case IPv6 is misconfigured at your hosting provider, see [this](http://www.debianadmin.com/how-to-disable-ipv6-in-debian.html).
 
 # Ruby setup
 
