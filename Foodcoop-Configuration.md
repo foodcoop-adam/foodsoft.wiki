@@ -14,3 +14,6 @@ When a new foodcoop starts, there are a couple of choices to make.
   * if _protected_, then you can send a secret link to interested people; you can choose whether they will need to pay a membership fee first before they can order, or not
   * if _no_, then admins need to create user accounts manually
 * _payment_: iDEAL, PIN or manual (cash or bank transactions)
+* _order schedule_, how often and when do you want to have an order cycle?
+  * _pickup day_, e.g. every two weeks on wednesday
+  * _order closes_, e.g. every two weeks on monday
