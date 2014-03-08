@@ -2,7 +2,7 @@ When a new foodcoop starts, there are a couple of choices to make.
 
 * _name_ of the foodcoop
 * _short name_ becomes part of the website address
-* _contact_ (general contact details, e.g. for letter headers )
+* _contact_ (general contact details, e.g. for letter headers)
   * _address_
   * _email_
   * _phone_
