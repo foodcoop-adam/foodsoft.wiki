@@ -182,7 +182,7 @@ We've started to use [graphdat] for real-time monitoring.
   * set graphdat mysql config to localhost
   * optionally add `host = 127.0.0.1` to `/etc/mysql/my.cnf`'s `[client]` section
   * make sure capistrano `deploy:initial` task adds `host: 127.0.0.1` to `database.yml`
-* install [relay](http://developer.graphdat.com/relays)
+* install [relay](http://developer.graphdat.com/relays) -- **skipped** since it requires to run as root
   * install nodejs from [backports](http://backports.debian.org/Instructions/) when needed ([extra info](http://198.27.86.45/installing-nodejsnpmghost-on-debian-wheezy/))
   * install npm: `curl https://npmjs.org/install.sh | sh`
   * and follow the remaining [instructions](http://developer.graphdat.com/relays)
