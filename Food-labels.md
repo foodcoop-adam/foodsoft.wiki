@@ -12,7 +12,7 @@ In the current database, we've found the following labels:
 [_MSC_](http://www.msc.org/),
 _WLD_, _BAP_, _ASC_, _IMO_, _KIE_, _WIL_  
 [_CCPAE_](http://www.ccpae.org/) (Spanish Bio),
-[Global GAP](http://www.globalgap.org/)
+[_Global GAP_](http://www.globalgap.org/)
 
 * [Keukermerken (voedingscentrum)](http://www.voedingscentrum.nl/encyclopedie/keurmerken.aspx)
 * [Milieucentraal over keurmerken](http://www.milieucentraal.nl/thema%27s/thema-2/keurmerken-labels-en-logos/)
