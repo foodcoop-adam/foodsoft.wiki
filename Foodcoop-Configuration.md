@@ -7,7 +7,7 @@ When a new foodcoop starts, there are a couple of choices to make.
   * _email_
   * _phone_
   * _homepage_ (after login users will be redirected)
-* _margin_, percentage that the foodcoop adds to the net price to cover costs
+* _margin_, percentage that the foodcoop adds to the gross price to cover costs
 * _membership fee_, what new members need to pay before they can participate
 * _signup form_ whether there is a signup form
   * if _yes_, then anyone can signup; after payment of their membership fee they can participate
