@@ -17,6 +17,7 @@ When a new foodcoop starts, there are a couple of choices to make.
 * _order payment_: when members need to pay an order
   * _after order_: right after ordering, before the order closes (like a webshop); only paid articles will be ordered
   * _minimum balance_: members can charge their foodsoft account at any moment (e.g. after ordering), but can only order when their balance is above a certain minimum
-  * _prepaid_: members can charge their foodsoft account and they can only order as much as they have on it * _order schedule_, how often and when do you want to have an order cycle?
+  * _prepaid_: members can charge their foodsoft account and they can only order as much as they have on it
+* _order schedule_, how often and when do you want to have an order cycle?
   * _pickup day_, e.g. every two weeks on wednesday
   * _order closes_, e.g. every two weeks on monday
