@@ -13,7 +13,7 @@ When a new foodcoop starts, there are a couple of choices to make.
   * if _yes_, then anyone can signup; after payment of their membership fee they can participate
   * if _protected_, then you can send a secret link to interested people; you can choose whether they will need to pay a membership fee first before they can order, or not
   * if _no_, then admins can invite users by email or create accounts manually.
-* _payment method_: iDEAL, PIN or manual (cash or bank transactions) (more methods to come)
+* _payment method_: iDEAL, PIN or manual (cash or bank transactions) (more to come)
 * _order payment_: when members need to pay an order
   * _after order_: only paid articles are ordered, like a webshop
   * _balance_: anytime, as long as the balance is above a certain minimum
