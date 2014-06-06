@@ -175,6 +175,24 @@ We're using a Debian virtual machine at greenhost.nl to host foodsoft instances.
    deploy   ALL=(foodsoft) NOPASSWD: ALL
    ```
 
+* Log rotation. Create a file `/etc/logrotate.d/railsapps`
+    ```
+    # logrotate config for Rails apps deployed with Capistrano
+    # http://stackoverflow.com/a/4883967
+    /www/apps/shared/*/log/*.log {
+      minsize 10M
+      maxsize 100M
+      weekly
+      missingok
+      rotate 52
+      dateext
+      compress
+      delaycompress
+      notifempty
+      copytruncate
+    }
+    ```
+
 # Monitoring
 We've started to use [graphdat] for real-time monitoring.
 
