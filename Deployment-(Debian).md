@@ -31,12 +31,12 @@ We're using a Debian virtual machine at greenhost.nl to host foodsoft instances.
 
 * `apt-get install apache2-mpm-worker`
 * [install Passenger](http://www.modrails.com/documentation/Users%20guide%20Apache.html#install_on_debian_ubuntu) from its apt repository
-     ```sh
-     apt-get install apt-transport-https
-     echo "deb https://oss-binaries.phusionpassenger.com/apt/passenger wheezy main" >>/etc/apt/sources.list
-     apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 561F9B9CAC40B2F7
-     apt-get install apache2-mpm-worker libapache2-mod-passenger
-     ```
+    ```sh
+    apt-get install apt-transport-https
+    echo "deb https://oss-binaries.phusionpassenger.com/apt/passenger wheezy main" >>/etc/apt/sources.list
+    apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 561F9B9CAC40B2F7
+    apt-get install apache2-mpm-worker libapache2-mod-passenger
+    ```
 * Disable cgi-bin (comment lines) in `/etc/apache2/sites-available/default` and `default-ssl`
 * set `ServerName`, set `ServerAdmin` in `/etc/apache2/sites-available/default` (globally, outside `VirtualHost`)
 * Setup SSL
