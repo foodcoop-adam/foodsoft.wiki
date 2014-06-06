@@ -179,17 +179,18 @@ We're using a Debian virtual machine at greenhost.nl to host foodsoft instances.
     ```
     # logrotate config for Rails apps deployed with Capistrano
     # http://stackoverflow.com/a/4883967
-    /www/apps/shared/*/log/*.log {
-      minsize 10M
+    /www/apps/*/shared/log/*.log {
+      minsize 1M
       maxsize 100M
       weekly
       missingok
-      rotate 52
+      maxage 365
       dateext
       compress
       delaycompress
       notifempty
       copytruncate
+      su foodsoft deploy
     }
     ```
 
