@@ -5,7 +5,9 @@ The version of foodsoft we're running is at [foodcoop-adam](https://github.com/f
 * ~~Import from different file formats (branch [multiimport](https://github.com/foodcoop-adam/foodsoft/tree/multiimport))~~ (currently not present)
 * Rigorous user-interface changes
 * Custom navigation bar, hidden for non-admin tasks
-* A lot of other small changes
+* A lot of other big and small changes
+
+My goal is to merge all of this into upstream, with configurable options when applicable.
 
 To find out which commits are on master that aren't on other branches, make sure that you have all feature branches in your checkout of the repository, then run (see also [stackoverflow](http://stackoverflow.com/questions/1710894/using-git-show-all-commits-that-are-in-one-branch-but-not-the-others))
 
