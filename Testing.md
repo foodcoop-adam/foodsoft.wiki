@@ -6,3 +6,5 @@
 * Testing for plugins [[foodcoops#203](https://github.com/foodcoops/foodsoft/issues/203)]; at the very least, package plugin tests in the plugin path
 
 * Moving to [Cucumber](http://cukes.info/) ?
+
+* If we'd have remember-me functionality (on login), test that (based on [this](https://platformonrails.wordpress.com/2013/02/28/testing-cookies-and-remember_me-functionality-with-rspec-capybara/), perhaps)
