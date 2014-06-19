@@ -190,7 +190,7 @@ We're using a Debian virtual machine at greenhost.nl to host foodsoft instances.
       delaycompress
       notifempty
       copytruncate
-      su foodsoft deploy
+      su deploy deploy
     }
     ```
 
