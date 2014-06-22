@@ -1,4 +1,4 @@
-Welcome to the foodsoft developer wiki of Foodcoop Amsterdam! This is the place where you can get started to contribute to Foodcoop Amsterdam's version of [foodsoft](https://github.com/foodcoops/foodsoft). For more information about the main foodsoft repository, please see [it's wiki](https://github.com/foodcoops/foodsoft/wiki).
+Welcome to the Foodsoft developer wiki of FoodCoopNL! This is the place where you can get started to contribute to FoodCoopNL's version of [foodsoft](https://github.com/foodcoops/foodsoft). For more information about the main foodsoft repository, please see [it's wiki](https://github.com/foodcoops/foodsoft/wiki).
 
 * [Developing Guidelines](https://github.com/foodcoops/foodsoft/wiki/Developing-Guidelines) (upstream)
 * [Translation](https://github.com/foodcoops/foodsoft/wiki/Translation) (upstream)
