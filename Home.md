@@ -8,7 +8,9 @@ Welcome to the foodsoft developer wiki of Foodcoop Amsterdam! This is the place 
 * [[Foodcoop Configuration]], choices when starting a new foodcoop with foodsoft
 * Deployment of a virtual server, installation and configuration of foodsoft - production. For
   [CentOS](Deployment-%28CentOS%29) and [Debian](Deployment-%28Debian%29).
-* [[Food labels]] and ratings
+* Ideas and Dreams
+  * [[Food labels]] and ratings
+  * [[Discovering values]]
 * Mailing-lists
   * general foodsoft, see [here](https://github.com/foodcoops/foodsoft/wiki)
   * A closed mailing-list for our operations team: [foodsoft-adam-ops](http://foodsoft.51229.x6.nabble.com/foodsoft-adam-ops-f6.html)
