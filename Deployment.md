@@ -1,1 +1,1 @@
-See either deployment on [CentOS](Deployment-%28CentOS%29) or [Debian](Deployment-%28Debian%29) (more recent).
+See either deployment on [CentOS](Deployment-%28CentOS%29) or [Debian](Deployment-%28Debian%29) (latter is more recent).
