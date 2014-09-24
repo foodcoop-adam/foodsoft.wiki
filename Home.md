@@ -2,7 +2,6 @@ Welcome to the Foodsoft developer wiki of FoodCoopNL! This is the place where yo
 
 * [Developing Guidelines](https://github.com/foodcoops/foodsoft/wiki/Developing-Guidelines) (upstream)
 * [Translation](https://github.com/foodcoops/foodsoft/wiki/Translation) (upstream)
-* [[Developing]], how to use and update the foodcoop-adam infrastructure.
 * What needs [[Testing]].
 * [[Foodcoop adaptations]], what we use as foodcoop-adam and how it relates to upstream.
 * [[Foodcoop Configuration]], choices when starting a new foodcoop with foodsoft
