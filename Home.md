@@ -4,6 +4,7 @@ Welcome to the Foodsoft developer wiki of FoodCoopNL! This is the place where yo
 * [Translation](https://github.com/foodcoops/foodsoft/wiki/Translation) (upstream)
 * What needs [[Testing]].
 * [[Foodcoop adaptations]], what we use as foodcoop-adam and how it relates to upstream.
+* [General developer documents](https://github.com/foodcoop-adam/foodcoop-adam.github.io/tree/developer-docs), things that don't fit on the wiki
 * [[Foodcoop Configuration]], choices when starting a new foodcoop with foodsoft
 * Deployment of a virtual server, installation and configuration of foodsoft - production. For
   [CentOS](Deployment-%28CentOS%29) and [Debian](Deployment-%28Debian%29).
