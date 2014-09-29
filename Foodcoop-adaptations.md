@@ -14,7 +14,7 @@ Non-exhaustive list of changes:
 * (Use of select2 for more dropdowns, not so important)
 
 Branch _beta_ has additionally:
-* Totally redesigned member ordering, where suppliers from all suppliers are presented by category.
+* Totally redesigned member ordering, where articles from all suppliers are presented by category.
 * Payorder plugin, with shopping-cart-like functionality
 * Maximum order quantity for articles
 * Hierarchical categories (_feature/nested_categories_)
