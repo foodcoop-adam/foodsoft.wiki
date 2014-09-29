@@ -10,6 +10,7 @@ Non-exhaustive list of changes:
 * Expansion of some variables in footer and configurable texts
 * Margin can be configured per group (_feature/group_markup_; see also [foodcoops#289](https://github.com/foodcoops/foodsoft/issues/289))
 * Order can be sent directly to supplier on closing (_feature/mailsupplier_)
+* Auto-convert spreadsheets using OpenOffice.org
 * Use fixed from address (for DMARC compliance) + mail refactor (_feature/fixed_mail_from_)
 * (Use of select2 for more dropdowns, not so important)
 
