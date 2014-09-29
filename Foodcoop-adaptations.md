@@ -13,13 +13,13 @@ Non-exhaustive list of changes:
 * Use fixed from address (for DMARC compliance) + mail refactor (_feature/fixed_mail_from_)
 * (Use of select2 for more dropdowns, not so important)
 
-Branch _feature-group_order_ajax-adam_ has additionally:
+Branch _beta_ has additionally:
 * Totally redesigned member ordering, where suppliers from all suppliers are presented by category.
 * Payorder plugin, with shopping-cart-like functionality
 * Maximum order quantity for articles
 * Hierarchical categories (_feature/nested_categories_)
 
-Feature-branches where this feature was developed are mentioned in brackes. They were subsequently merged into one of the main foodcoop-adam branches (_master_ or _feature-group_order_ajax-adam_). The main branches probably contain additional changes to it (although I've tried to backport patches to the branches). When merging functionality upstream, please take these branches as a starting point only. Also, these branches were developed from one of the main branches in this fork, or from upstream.
+Feature-branches where this feature was developed are mentioned in brackes. They were subsequently merged into one of the main foodcoop-adam branches (_master_ or _beta_). The main branches probably contain additional changes to it (although I've tried to backport patches to the branches). When merging functionality upstream, please take these branches as a starting point only. Also, these branches were developed from one of the main branches in this fork, or from upstream.
 
 The desire is to merge all of this into upstream, with configurable options when applicable.
 
