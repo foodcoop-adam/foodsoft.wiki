@@ -13,7 +13,7 @@ Non-exhaustive list of changes:
 * Use fixed from address (for DMARC compliance) + mail refactor (_feature/fixed_mail_from_)
 * (Use of select2 for more dropdowns, not so important)
 
-Branch `feature-group_order_ajax-adam` has additionally:
+Branch _feature-group_order_ajax-adam_ has additionally:
 * Totally redesigned member ordering, where suppliers from all suppliers are presented by category.
 * Payorder plugin, with shopping-cart-like functionality
 * Maximum order quantity for articles
