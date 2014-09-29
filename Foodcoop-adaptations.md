@@ -18,7 +18,7 @@ Branch _beta_ has additionally:
 * Payorder plugin, with shopping-cart-like functionality
 * Maximum order quantity for articles
 * Hierarchical categories (_feature/nested_categories_)
-* Choose price computation model (deposit and tax handling)
+* Choose price computation model (deposit and tax handling) (see `ArticlePrice`)
 
 Feature-branches where this feature was developed are mentioned in brackes. They were subsequently merged into one of the main foodcoop-adam branches (_master_ or _beta_). The main branches probably contain additional changes to it (although I've tried to backport patches to the branches). When merging functionality upstream, please take these branches as a starting point only. Also, these branches were developed from one of the main branches in this fork, or from upstream.
 
