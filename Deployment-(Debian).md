@@ -208,6 +208,26 @@ We've started to use [graphdat] for real-time monitoring.
   * install npm: `curl https://npmjs.org/install.sh | sh`
   * and follow the remaining [instructions](http://developer.graphdat.com/relays)
 
-TODO
+# Backups
+Currently there is no solid backup strategy. To have at least something, the following script is used to make a quick backup of all relevant data and configuration (only web statistics are missing).
+
+```sh
+DATE=`date +%Y%m%d`
+DIR=./$DATE
+HOST=order.foodcoop.nl
+
+for db in `ssh ${HOST} cat /www/apps/*/current/config/{database,app_config}.yml \
+	          | sed 's/#.*$//; s/^\s*database:\s*\(.\+\)\s*$/\1/p; d' \
+	          | grep -v '_tmp\|_test\|_demo\|true' \
+ 	          | sort | uniq`; do
+    ssh $HOST mysqldump $db | gzip -c >${DIR}/fcnl-$db.sql.gz;
+done
+for cfg in `ssh ${HOST} ls /www/apps/*/current/config/app_config.yml`; do
+    app=`echo "$cfg" | sed 's/^\/www\/apps\/\([^\/]\+\)\/.*/\1/p;d'`;
+    ssh ${HOST} cat $cfg | gzip -c >${DIR}/fcnl-$app.app_config.gz;
+done
+```
+
+# TODO
 * Apache config for foodsoft
 * after some time, [mysqltuner](http://packages.debian.org/squeeze/mysqltuner)
