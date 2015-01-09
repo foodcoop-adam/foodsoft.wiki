@@ -175,6 +175,21 @@ We're using a Debian virtual machine at greenhost.nl to host foodsoft instances.
    deploy   ALL=(foodsoft) NOPASSWD: ALL
    ```
 
+* Apache config for a deployment:
+
+   ```httpd.conf
+   Alias /f /www/apps/foodsoft_main/current/public
+   <Directory /www/apps/foodsoft_main/current/public>
+     Options -MultiViews
+   </Directory>
+   <Location /f>
+     PassengerBaseURI /f
+     PassengerAppRoot /www/apps/foodsoft_main/current
+     PassengerUser    foodsoft
+     PassengerGroup   foodsoft
+   </Location>
+   ```
+
 * Log rotation. Create a file `/etc/logrotate.d/railsapps`
     ```
     # logrotate config for Rails apps deployed with Capistrano
@@ -227,7 +242,3 @@ for cfg in `ssh ${HOST} ls /www/apps/*/current/config/app_config.yml`; do
     ssh ${HOST} cat $cfg | gzip -c >${DIR}/fcnl-$app.app_config.gz;
 done
 ```
-
-# TODO
-* Apache config for foodsoft
-* after some time, [mysqltuner](http://packages.debian.org/squeeze/mysqltuner)
