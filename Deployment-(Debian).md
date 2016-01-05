@@ -1,4 +1,4 @@
-We're using a Debian virtual machine at greenhost.nl to host foodsoft instances. This page is a log of things there were needed to get a deployed website. There's also a page on [deployment on CentOS](Deployment-%28CentOS%29)
+We're using a Debian virtual machine at greenhost.nl to host foodsoft instances. This page is a log of things there were needed to get a deployed website. There's also an older page on [deployment on CentOS](Deployment-%28CentOS%29).
 
 # General system setup
 
@@ -25,7 +25,7 @@ We're using a Debian virtual machine at greenhost.nl to host foodsoft instances.
     gem: --no-rdoc --no-ri
     ```
 
-* Install Ruby: `rvm install 2.0`, this will install it for all users.
+* Install Ruby: `rvm install 2.2`, this will install it for all users.
 
 # Apache setup
 
@@ -40,10 +40,10 @@ We're using a Debian virtual machine at greenhost.nl to host foodsoft instances.
 * Disable cgi-bin (comment lines) in `/etc/apache2/sites-available/default` and `default-ssl`
 * set `ServerName`, set `ServerAdmin` in `/etc/apache2/sites-available/default` (globally, outside `VirtualHost`)
 * Setup SSL
-  * Get certificate, e.g. from [gogetssl](http://www.gogetssl.com/domain-validation/comodo-positive-ssl/) (PositiveSSL), save key and file e.g. in `/etc/ssl/private`. Check permissions!
+  * Install [letsencrypt](http://letsencrypt.org/)
+  * Obtain certificate with `letsencrypt-auto certonly --webroot -w /var/www -d order.foodcoop.nl`
   * `a2enmod ssl && a2ensite default-ssl`
-  * Store chain in separate file, in reverse order, without certificate (explained [here](https://support.comodo.com/index.php?_m=knowledgebase&_a=viewarticle&kbarticleid=1209))
-  * Set `SSLCertificateFile`, `SSLCertificateKeyFile` and `SSLCertificateChainFile` (in `/etc/sites-enabled/default-ssl`)
+  * Set `SSLCertificateFile`, `SSLCertificateKeyFile` and `SSLCertificateChainFile` (in `/etc/sites-enabled/default-ssl`) - see where [letsencrypt put them](https://letsencrypt.readthedocs.org/en/latest/using.html#where-are-my-certificates)
   * check configuration at [SSL Labs](https://www.ssllabs.com/ssltest/) (or at [gogetssl](https://www.gogetssl.com/check-ssl-installation/))
   * redirect all to https in http config: `Redirect permanent / https://order.foodcoop.nl/`
 * Setup administration area in `/etc/apache2/sites-available/default-ssl`
