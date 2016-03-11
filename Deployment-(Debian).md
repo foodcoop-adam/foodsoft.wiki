@@ -98,7 +98,7 @@ We're using a Debian virtual machine at greenhost.nl to host foodsoft instances.
     ```
 
 * Update cronjob in `/etc/cron.d/awstats` and replace user `www-data` with `awstats`.
-* Add Apache config in `default-ssl`
+* Add Apache config in `default-ssl`:
     ```httpd.conf
     Alias /admin/awstats/icon/ /usr/share/awstats/icon/
     Alias /admin/awstats/classes/ /usr/share/java/awstats/
