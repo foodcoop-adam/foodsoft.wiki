@@ -37,6 +37,7 @@ We're using a Debian virtual machine at greenhost.nl to host foodsoft instances.
     apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 561F9B9CAC40B2F7
     apt-get install apache2-mpm-worker libapache2-mod-passenger
     ```
+
 * Disable cgi-bin (comment lines) in `/etc/apache2/sites-available/default` and `default-ssl`
 * set `ServerName`, set `ServerAdmin` in `/etc/apache2/sites-available/default` (globally, outside `VirtualHost`)
 * Setup SSL
@@ -78,6 +79,7 @@ We're using a Debian virtual machine at greenhost.nl to host foodsoft instances.
     adduser awstats adm
     chown -R awstats:awstats /var/lib/awstats/ /var/cache/awstats
     ```
+
 * Setup default AWStats configuration in `/etc/awstats/awstats.conf.local`:
     ```awstats
     EnableLockForUpdate=1
@@ -87,12 +89,14 @@ We're using a Debian virtual machine at greenhost.nl to host foodsoft instances.
     AllowFullYearView=1
     LogFormat=1
     ```
+
 * For each host, create a corresponding configuration file:
     ```awstats
     Include "/etc/awstats/awstats.conf"
     SiteDomain="order.foodcoop.nl"
     OnlyFiles="REGEX[democoop\/]"
     ```
+
 * Update cronjob in `/etc/cron.d/awstats` and replace user `www-data` with `awstats`.
 * Add Apache config in `default-ssl`
     ```httpd.conf
@@ -109,15 +113,14 @@ We're using a Debian virtual machine at greenhost.nl to host foodsoft instances.
 
 * `apt-get install mysql-server redis-server`
 * Set complex root password, create /root/.my.cnf (proper permissions!)
-
     ```my.cnf
     [client]
     user = root
     password = very_complex_mysql_root_passwd
     ```
+
 * Install [resque-web](https://github.com/kennethkalmer/resque-web-passenger) to monitor resque queues
     * Install using GIT
-
       ```sh
       cd /usr/local
       git clone https://github.com/wvengen/resque-web-passenger.git
@@ -129,7 +132,7 @@ We're using a Debian virtual machine at greenhost.nl to host foodsoft instances.
       ```
 
     * then, as normal user in same dir, run `rvmsudo bundle install`
-    * add to apache config in `/etc/apache2/sites-available/default-ssl`
+    * add to apache config in `/etc/apache2/sites-available/default-ssl`:
 
       ```httpd.conf
       # resque-web
@@ -144,11 +147,9 @@ We're using a Debian virtual machine at greenhost.nl to host foodsoft instances.
       </Directory>
       ```
 
-
 # Foodsoft deployment
 
 * Create a user foodsoft will run as, and a deployment user
-
    ```sh
    adduser --disabled-password --disabled-login --group foodsoft
    adduser --disabled-password foodsoft
@@ -161,7 +162,6 @@ We're using a Debian virtual machine at greenhost.nl to host foodsoft instances.
   And setup the ssh authorized keys (e.g. see [here](http://capistranorb.com/documentation/getting-started/authentication-and-authorisation/)).
 
 * Install dependencies for gems:
-
    ```sh
    apt-get install libmysqlclient-dev libcurl3-dev libxml2-dev libxslt-dev libffi-dev libreadline-dev
    ```
@@ -170,13 +170,11 @@ We're using a Debian virtual machine at greenhost.nl to host foodsoft instances.
   * create deploy sql user, store login in his `~/.my.cnf` under `[client]`
   * grant sql grant and create to the deploy user
   * allow to sudo to `foodsoft` (for running resque), add this in `/etc/sudoers.d/deploy`
-
    ```sudoers
    deploy   ALL=(foodsoft) NOPASSWD: ALL
    ```
 
 * Apache config for a deployment:
-
    ```httpd.conf
    Alias /f /www/apps/foodsoft_main/current/public
    <Directory /www/apps/foodsoft_main/current/public>
