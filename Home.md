@@ -1,4 +1,4 @@
-Welcome to the Foodsoft developer wiki of the foodcoop-adam fork! This is the place where you can get started to contribute to this version of [foodsoft](https://github.com/foodcoops/foodsoft), which is used mainly in the Netherlands (but not language-bound), including those running on [Voedselcollectief NL](http://www.voedselcollectief.org). For more information about the main foodsoft repository, please see the [upstream wiki](https://github.com/foodcoops/foodsoft/wiki).
+Welcome to the Foodsoft developer wiki of the foodcoop-adam fork! This is the place where you can get started to contribute to this version of [foodsoft](https://github.com/foodcoops/foodsoft), which is used mainly in Amsterdam, NL (but not language-bound). For more information about the main foodsoft repository, please see the [upstream wiki](https://github.com/foodcoops/foodsoft/wiki).
 
 * [Developing Guidelines](https://github.com/foodcoops/foodsoft/wiki/Developing-Guidelines) (upstream)
 * [Translation](https://github.com/foodcoops/foodsoft/wiki/Translation) (upstream)
