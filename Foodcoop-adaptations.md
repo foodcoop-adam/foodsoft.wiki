@@ -1,4 +1,4 @@
-[Voedselcollectief NL](http://www.voedselcollectief.nl/)'s fork of Foodsoft has quite some differences with upstream. This page is here to describe them, and track progress. There is another page for [[Deployment]] notes.
+This fork of Foodsoft has quite some differences with upstream. This page is here to describe them, and track progress. There is another page for [[Deployment]] notes.
 
 We'd like to merge these changes into upstream, progress is tracked at [#163](https://github.com/foodcoop-adam/foodsoft/issues/163), which is more or less the successor to this page.
 
