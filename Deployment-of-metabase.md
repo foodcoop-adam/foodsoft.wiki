@@ -20,7 +20,7 @@ export MB_DB_HOST=localhost
 
 export MB_JETTY_HOST=localhost # be careful
 
-java -Dfile.encoding=UTF-8 -Xmx256m -jar /usr/local/lib/metabase.jar $@
+exec java -Dfile.encoding=UTF-8 -Xmx256m -jar /usr/local/lib/metabase.jar $@
 ```
 
 and `chmod 0550 /usr/local/bin/metabase` to avoid leaking credentials.
